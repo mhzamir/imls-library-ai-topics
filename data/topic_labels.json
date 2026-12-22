@@ -1,0 +1,8 @@
+{
+  "_note": "Draft labels written by an LLM (Claude) on 2026-12-22 from each topic's top terms and its most representative abstracts. NEEDS HUMAN REVIEW. They are for display only; no result depends on them.",
+  "0": {"label": "AI for collections access, discovery and metadata", "status": "llm_draft_needs_human_review"},
+  "1": {"label": "AI literacy programs for librarians and learners", "status": "llm_draft_needs_human_review"},
+  "2": {"label": "Data curation, web archives and information research", "status": "llm_draft_needs_human_review"},
+  "3": {"label": "Public libraries, civic engagement and AI", "status": "llm_draft_needs_human_review"},
+  "4": {"label": "AI skills and professional development for staff", "status": "llm_draft_needs_human_review"}
+}

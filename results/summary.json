@@ -1,0 +1,40 @@
+{
+  "screening": {
+    "grants_returned_by_searches": 95,
+    "pages_not_found": 8,
+    "with_description": 87,
+    "description_mentions_ai": 79,
+    "excluded_no_ai_term_in_description": 8
+  },
+  "k_chosen": 5,
+  "seed_stability_ari_mean_pairwise": 0.726,
+  "seed_stability_ari_vs_reported_model_mean": 0.652,
+  "vocabulary_size": 994,
+  "grants_by_office": {
+    "Office of Library Services": 64,
+    "Office of Museum Services": 15
+  },
+  "grants_by_fiscal_year": {
+    "2007": 1,
+    "2013": 1,
+    "2015": 1,
+    "2016": 1,
+    "2017": 3,
+    "2018": 2,
+    "2019": 2,
+    "2020": 3,
+    "2021": 2,
+    "2022": 6,
+    "2023": 1,
+    "2024": 11,
+    "2026": 45
+  },
+  "federal_funds_total": 22801670,
+  "median_award": 245944,
+  "median_description_words": 131,
+  "period_counts": {
+    "FY2025-26": 45,
+    "FY2020-24": 23,
+    "FY2007-19": 11
+  }
+}
