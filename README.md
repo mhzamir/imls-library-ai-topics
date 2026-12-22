@@ -1,5 +1,7 @@
 # What are libraries and museums funded to do with AI? Topic modeling of IMLS grants
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25520450.svg)](https://doi.org/10.5281/zenodo.25520450)
+
 An NLP study of every Institute of Museum and Library Services (IMLS) grant whose public abstract mentions artificial intelligence: **79 grants worth $22.8 million, from FY2007 to FY2026.**
 The abstracts were collected from the IMLS awarded-grants database, screened, and grouped into themes with a topic model, so that a library leader, funder or researcher can see at a glance where federal AI money for libraries and museums is going.
 
@@ -94,6 +96,17 @@ notebooks/   walkthrough.ipynb (runs the analysis and shows every table and char
 
 Inspired by the UNDP SDG AI Lab's portfolio sensemaking work, where volunteer data scientists used topic modeling to cluster themes across UNDP's past project documents and turn an archive into a planning tool ([UN Volunteers](https://www.unv.org/story/site-un-volunteers-and-online-volunteers-join-forces-digital-transformation-accelerate-sdg)). This repository is an independent, original analysis of public IMLS data and is not affiliated with UNDP, UN Volunteers or IMLS. It complements [ai-in-us-libraries](https://github.com/mhzamir/ai-in-us-libraries), a case dataset of AI projects in U.S. libraries.
 
+## How to cite
+
+If you use this code, data or findings, please cite the archived release on Zenodo:
+
+> Zamir, H. (2026). What libraries and museums are funded to do with AI: topic modeling of IMLS grant abstracts (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25520450
+
+- **This version (v1.0.0):** [10.5281/zenodo.25520450](https://doi.org/10.5281/zenodo.25520450)
+- **All versions:** [10.5281/zenodo.25520449](https://doi.org/10.5281/zenodo.25520449), which always points to the latest release.
+
+GitHub's "Cite this repository" button reads the same details from `CITATION.cff`.
+
 ## Author
 
-Dr. Hassan Zamir, School of Information Studies, Dominican University. See `CITATION.cff` to cite this work. Code is MIT licensed.
+Dr. Hassan Zamir, School of Information Studies, Dominican University. See [How to cite](#how-to-cite) above. Code is MIT licensed.

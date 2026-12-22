@@ -7,6 +7,14 @@ authors:
     given-names: Hassan
     affiliation: "School of Information Studies, Dominican University"
     orcid: "https://orcid.org/0009-0009-3023-4952"
+doi: 10.5281/zenodo.25520450
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25520450
+    description: "Zenodo DOI for version v1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.25520449
+    description: "Zenodo concept DOI for all versions"
 repository-code: "https://github.com/mhzamir/imls-library-ai-topics"
 license: MIT
 version: 1.0.0
