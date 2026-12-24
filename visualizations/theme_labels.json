@@ -1,0 +1,8 @@
+{
+  "_note": "Edit these names and re-run scripts/make_figures.py to relabel every figure. Status: proposed names, not yet confirmed by the author. Numbers are the NMF topic ids in results/grant_topic_assignments.csv.",
+  "0": {"label": "AI for describing and discovering collections", "short": "Collections"},
+  "1": {"label": "Librarian-led AI literacy", "short": "AI literacy"},
+  "2": {"label": "AI for research data, web archives and scholarly documents", "short": "Research data"},
+  "3": {"label": "Public AI learning and civic engagement", "short": "Public and civic"},
+  "4": {"label": "AI skills for the library and museum workforce", "short": "Workforce skills"}
+}

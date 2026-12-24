@@ -1,0 +1,526 @@
+term_a,term_b,abstracts_together,npmi
+texas,north texas,8,0.861
+north,north texas,8,0.823
+activities,activities include,7,0.778
+school,school information,7,0.745
+literacy,ai literacy,7,0.686
+north,texas,8,0.684
+professional,professional development,8,0.671
+texas,information science,5,0.648
+department,north texas,6,0.619
+training,professional development,7,0.579
+science,information science,6,0.574
+department,north,7,0.555
+science,department,9,0.548
+collections,digital collections,7,0.547
+include,activities include,7,0.547
+learning,machine learning,8,0.539
+skills,professional development,6,0.533
+collaboration,professional development,5,0.513
+science,texas,8,0.507
+development,professional development,8,0.502
+department,texas,6,0.496
+department,information science,4,0.496
+north texas,information science,3,0.488
+discovery,digital collections,5,0.48
+include,activities,9,0.478
+training,skills,9,0.472
+science,north texas,6,0.462
+activities,students,6,0.462
+information,school information,7,0.459
+collections,archival,11,0.451
+collections,discovery,10,0.445
+students,activities include,4,0.444
+school,education,6,0.431
+information,information science,6,0.431
+design,model,7,0.43
+structured,professional development,4,0.429
+collections,metadata,10,0.414
+training,collaboration,7,0.411
+training,staff,7,0.411
+tools,team,12,0.407
+state,model,7,0.403
+address,workforce,5,0.397
+technologies,activities include,4,0.392
+science,north,7,0.388
+archives,archival,9,0.388
+digital,digital collections,7,0.386
+librarians,north texas,6,0.384
+metadata,materials,6,0.384
+information,north,9,0.379
+skills,collaboration,6,0.376
+design,framework,6,0.376
+information,science,12,0.375
+archives,north texas,5,0.366
+north,information science,3,0.364
+education,information science,3,0.364
+development,professional,11,0.363
+professional,structured,6,0.361
+data,school information,4,0.348
+metadata,digital collections,4,0.348
+metadata,school information,4,0.348
+intelligence ai,education,12,0.348
+technologies,professional development,4,0.348
+information,texas,8,0.346
+librarians,partnership,8,0.346
+librarians,model,8,0.346
+responsible,ai literacy,3,0.344
+metadata,discovery,7,0.344
+data,skills,7,0.344
+state,design,7,0.344
+workforce,ai literacy,3,0.344
+training,professional,8,0.342
+librarians,texas,7,0.341
+program,materials,6,0.339
+model,framework,5,0.337
+model,toolkit,5,0.337
+services,school,7,0.333
+training,address,6,0.327
+professional,staff,6,0.327
+public,collaboration,8,0.325
+development,collaboration,8,0.325
+responsible,workforce,4,0.322
+information,north texas,6,0.32
+data,school,6,0.32
+intelligence ai,professional,15,0.319
+archival,discovery,7,0.319
+staff,ai literacy,3,0.317
+academic,ai literacy,3,0.317
+results,digital collections,3,0.317
+toolkit,digital collections,3,0.317
+skills,structured,5,0.316
+literacy,workforce,5,0.316
+research,information,19,0.312
+technologies,activities,5,0.31
+information,department,8,0.308
+community,students,8,0.308
+digital,collections,14,0.306
+librarians,north,7,0.305
+program,collaboration,6,0.305
+responsible,north texas,3,0.303
+access,collections,11,0.298
+professional,national,6,0.296
+skills,information science,3,0.296
+public,design,9,0.295
+public,activities include,5,0.295
+students,structured,4,0.293
+north,responsible,4,0.293
+department,responsible,4,0.293
+librarians,information science,4,0.293
+tools,machine learning,5,0.293
+archival,metadata,7,0.293
+academic,workforce,4,0.293
+literacy,skills,6,0.289
+team,resources,7,0.281
+technologies,enhance,5,0.281
+activities,professional development,3,0.276
+collaboration,machine learning,3,0.276
+education,professional development,3,0.276
+staff,professional development,3,0.276
+data,information science,3,0.276
+team,digital collections,4,0.273
+information,school,8,0.273
+intelligence ai,activities include,7,0.271
+training,structured,5,0.271
+resources,generative artificial,3,0.27
+librarians,science,9,0.269
+training,technologies,6,0.267
+training,implement,6,0.267
+national,workforce,4,0.266
+model,workforce,4,0.266
+program,professional development,4,0.263
+science,machine learning,4,0.263
+open-source,toolkit,4,0.263
+framework,open-source,4,0.263
+results,staff,4,0.263
+address,education,4,0.263
+framework,toolkit,4,0.263
+academic,open-source,4,0.263
+librarians,workforce,6,0.261
+data,framework,5,0.261
+training,information science,3,0.258
+collections,activities include,4,0.257
+include,generative artificial,4,0.257
+skills,model,5,0.256
+design,school,5,0.256
+community,public,13,0.253
+development,activities,7,0.252
+national,machine learning,3,0.252
+public,activities,7,0.252
+team,discovery,7,0.252
+enhance,professional development,3,0.252
+archives,texas,5,0.25
+design,activities include,3,0.249
+skills,ai literacy,3,0.249
+access,archives,9,0.249
+design,school information,3,0.249
+public,services,10,0.246
+knowledge,professional development,4,0.245
+include,students,6,0.245
+program,training,7,0.244
+information,resources,8,0.241
+implement,materials,4,0.241
+professional,skills,6,0.241
+tools,generative artificial,4,0.241
+program,information science,3,0.24
+professional,collaboration,5,0.239
+professional,education,5,0.239
+archival,framework,5,0.239
+training,education,5,0.239
+professional,activities,5,0.239
+archival,open-source,5,0.239
+school,framework,4,0.237
+partnership,students,4,0.237
+national,toolkit,4,0.237
+national,address,4,0.237
+development,training,9,0.237
+access,metadata,8,0.236
+community,activities,7,0.236
+community,include,11,0.236
+research,school information,6,0.234
+research,team,14,0.232
+data,enhance,5,0.232
+state,center,5,0.232
+state,partnership,5,0.232
+metadata,school,5,0.232
+services,structured,5,0.231
+resources,north texas,3,0.229
+implement,professional development,3,0.229
+skills,implement,5,0.229
+technologies,machine learning,3,0.229
+state,activities include,3,0.229
+state,ai literacy,3,0.229
+metadata,generative artificial,3,0.229
+team,machine learning,4,0.228
+development,skills,8,0.228
+librarians,education,6,0.227
+librarians,department,6,0.227
+information,knowledge,10,0.227
+tools,staff,6,0.227
+access,digital collections,4,0.226
+access,generative artificial,4,0.226
+knowledge,technologies,6,0.224
+knowledge,information science,3,0.224
+learning,resources,7,0.223
+knowledge,training,7,0.222
+public,development,12,0.221
+science,archives,7,0.221
+science,collaboration,5,0.219
+program,education,5,0.219
+community,training,9,0.219
+public,model,7,0.219
+archives,department,5,0.219
+archives,north,5,0.219
+discovery,materials,4,0.218
+skills,texas,4,0.218
+skills,workforce,4,0.218
+literacy,responsible,4,0.218
+science,discovery,6,0.218
+program,skills,6,0.218
+intelligence ai,professional development,7,0.216
+intelligence ai,training,13,0.215
+librarians,skills,7,0.213
+librarians,literacy,7,0.213
+team,materials,5,0.212
+technologies,collaboration,4,0.212
+implement,toolkit,4,0.212
+implement,education,4,0.212
+resources,education,4,0.212
+technologies,staff,4,0.212
+collections,machine learning,4,0.212
+include,machine learning,4,0.212
+resources,north,4,0.212
+resources,department,4,0.212
+archival,generative artificial,3,0.211
+training,school information,3,0.211
+development,structured,6,0.211
+professional,activities include,3,0.211
+archival,activities include,3,0.211
+archival,digital collections,3,0.211
+access,archival,8,0.21
+intelligence ai,technologies,11,0.21
+professional,enhance,5,0.21
+access,open-source,6,0.21
+school,model,4,0.21
+intelligence ai,workforce,9,0.21
+enhance,national,4,0.21
+partnership,model,4,0.21
+discovery,machine learning,3,0.208
+metadata,implement,5,0.206
+responsible,texas,3,0.206
+workforce,structured,3,0.206
+responsible,structured,3,0.206
+information,team,10,0.202
+team,archival,7,0.201
+learning,team,9,0.2
+public,state,8,0.2
+digital,responsible,7,0.199
+knowledge,collaboration,5,0.199
+services,academic,5,0.199
+knowledge,staff,5,0.199
+development,activities include,4,0.198
+knowledge,science,7,0.198
+development,ai literacy,4,0.198
+tools,include,9,0.198
+tools,collections,9,0.198
+knowledge,literacy,6,0.197
+knowledge,skills,6,0.197
+knowledge,discovery,6,0.197
+tools,enhance,6,0.196
+librarians,school,6,0.196
+data,texas,4,0.196
+digital,discovery,9,0.195
+science,data,6,0.193
+program,ai literacy,3,0.193
+science,enhance,5,0.19
+skills,toolkit,4,0.189
+design,activities,4,0.189
+skills,activities,4,0.189
+skills,education,4,0.189
+literacy,activities,4,0.189
+literacy,staff,4,0.189
+design,north,4,0.189
+discovery,open-source,4,0.189
+discovery,results,4,0.189
+data,north texas,3,0.188
+community,activities include,4,0.185
+include,technologies,6,0.185
+implement,partnership,4,0.185
+digital,information,14,0.183
+research,north texas,6,0.183
+research,machine learning,6,0.183
+learning,professional development,4,0.181
+access,machine learning,4,0.181
+data,design,5,0.181
+team,open-source,5,0.181
+team,results,5,0.181
+team,department,5,0.181
+research,school,9,0.18
+research,partnership,9,0.18
+education,texas,3,0.179
+staff,materials,3,0.179
+education,structured,3,0.179
+framework,workforce,3,0.179
+learning,national,6,0.179
+address,responsible,3,0.179
+academic,responsible,3,0.179
+department,structured,3,0.179
+north,structured,3,0.179
+open-source,materials,3,0.179
+framework,structured,3,0.179
+department,materials,3,0.179
+collections,team,8,0.178
+team,archives,7,0.177
+development,staff,6,0.177
+services,school information,3,0.177
+development,north,6,0.177
+knowledge,generative artificial,3,0.177
+knowledge,ai literacy,3,0.177
+public,toolkit,6,0.177
+training,texas,4,0.176
+training,workforce,4,0.176
+archival,structured,4,0.176
+professional,workforce,4,0.176
+intelligence ai,development,17,0.176
+intelligence ai,public,17,0.176
+digital,tools,12,0.175
+public,training,8,0.173
+intelligence ai,information science,5,0.172
+intelligence ai,students,9,0.17
+services,enhance,5,0.17
+services,national,5,0.17
+services,center,5,0.17
+program,professional,6,0.17
+intelligence ai,staff,9,0.17
+digital,north texas,5,0.169
+data,education,4,0.167
+state,academic,4,0.167
+state,north,4,0.167
+metadata,open-source,4,0.167
+digital,metadata,9,0.166
+digital,department,7,0.164
+digital,north,7,0.164
+digital,results,7,0.164
+science,resources,5,0.163
+collections,results,5,0.163
+program,technologies,5,0.163
+program,implement,5,0.163
+design,center,4,0.162
+team,school information,3,0.161
+librarians,training,7,0.161
+tools,training,7,0.161
+public,skills,7,0.16
+development,literacy,7,0.16
+public,literacy,7,0.16
+training,literacy,5,0.159
+learning,tools,9,0.157
+collections,archives,7,0.157
+archives,responsible,4,0.157
+community,tools,10,0.156
+information,tools,10,0.156
+team,knowledge,7,0.155
+national,texas,3,0.154
+school,structured,3,0.154
+model,structured,3,0.154
+enhance,structured,3,0.154
+center,structured,3,0.154
+research,generative artificial,5,0.153
+development,north texas,4,0.153
+team,metadata,6,0.152
+activities,staff,3,0.152
+science,professional development,3,0.152
+activities,collaboration,3,0.152
+results,toolkit,3,0.152
+address,results,3,0.152
+open-source,staff,3,0.152
+collaboration,staff,3,0.152
+education,department,3,0.152
+academic,department,3,0.152
+academic,address,3,0.152
+collaboration,education,3,0.152
+development,science,8,0.148
+professional,students,4,0.147
+professional,address,4,0.147
+archival,students,4,0.147
+tools,students,5,0.146
+librarians,toolkit,5,0.146
+librarians,academic,5,0.146
+tools,activities,5,0.146
+services,technologies,5,0.143
+learning,training,7,0.143
+knowledge,resources,5,0.143
+data,national,4,0.14
+data,model,4,0.14
+research,data,10,0.14
+public,include,9,0.14
+development,information science,3,0.14
+knowledge,texas,4,0.139
+services,workforce,4,0.139
+science,skills,5,0.138
+archives,discovery,5,0.138
+program,literacy,5,0.138
+discovery,technologies,4,0.137
+skills,resources,4,0.137
+discovery,resources,4,0.137
+knowledge,north texas,3,0.136
+knowledge,machine learning,3,0.136
+research,science,11,0.135
+include,enhance,5,0.134
+collections,enhance,5,0.134
+intelligence ai,enhance,9,0.133
+intelligence ai,program,12,0.133
+implement,texas,3,0.132
+tools,activities include,3,0.132
+librarians,ai literacy,3,0.132
+technologies,materials,3,0.132
+tools,school information,3,0.132
+resources,texas,3,0.132
+tools,digital collections,3,0.132
+resources,responsible,3,0.132
+development,responsible,5,0.131
+development,texas,5,0.131
+development,workforce,5,0.131
+information,enhance,6,0.131
+digital,enhance,7,0.131
+community,partnership,6,0.131
+information,national,6,0.131
+access,students,5,0.13
+access,north,5,0.13
+access,activities,5,0.13
+learning,academic,5,0.13
+learning,collaboration,5,0.13
+research,tools,13,0.129
+research,librarians,13,0.129
+model,education,3,0.128
+model,students,3,0.128
+model,collaboration,3,0.128
+model,address,3,0.128
+partnership,framework,3,0.128
+archives,open-source,4,0.128
+science,education,4,0.128
+archives,results,4,0.128
+archives,framework,4,0.128
+enhance,activities,3,0.128
+center,education,3,0.128
+enhance,department,3,0.128
+enhance,staff,3,0.128
+center,collaboration,3,0.128
+model,open-source,3,0.128
+partnership,education,3,0.128
+school,collaboration,3,0.128
+program,academic,4,0.128
+enhance,open-source,3,0.128
+enhance,toolkit,3,0.128
+center,address,3,0.128
+program,staff,4,0.128
+program,department,4,0.128
+program,activities,4,0.128
+center,results,3,0.128
+enhance,results,3,0.128
+national,education,3,0.128
+research,texas,7,0.126
+digital,activities include,4,0.126
+team,implement,5,0.125
+development,knowledge,8,0.125
+access,discovery,6,0.123
+intelligence ai,skills,10,0.121
+team,north texas,3,0.12
+training,school,4,0.12
+archival,center,4,0.12
+access,science,7,0.119
+research,center,8,0.119
+services,literacy,5,0.118
+services,design,5,0.118
+public,librarians,9,0.118
+public,technologies,6,0.118
+intelligence ai,librarians,14,0.118
+access,activities include,3,0.118
+development,technologies,6,0.118
+research,information science,4,0.118
+learning,include,8,0.117
+community,materials,5,0.117
+digital,team,10,0.117
+information,metadata,7,0.117
+information,data,7,0.117
+community,workforce,5,0.117
+intelligence ai,ai literacy,5,0.116
+data,resources,4,0.115
+librarians,state,6,0.115
+tools,metadata,6,0.115
+state,technologies,4,0.115
+archives,metadata,5,0.114
+skills,design,4,0.114
+archival,professional,5,0.113
+design,workforce,3,0.111
+design,structured,3,0.111
+literacy,structured,3,0.111
+literacy,texas,3,0.111
+intelligence ai,activities,8,0.109
+knowledge,north,4,0.109
+knowledge,education,4,0.109
+intelligence ai,open-source,8,0.109
+services,education,4,0.109
+research,knowledge,11,0.108
+team,science,6,0.107
+knowledge,services,6,0.106
+technologies,education,3,0.105
+include,responsible,4,0.105
+collections,responsible,4,0.105
+technologies,students,3,0.105
+collections,materials,4,0.105
+resources,staff,3,0.105
+resources,collaboration,3,0.105
+implement,staff,3,0.105
+resources,open-source,3,0.105
+technologies,department,3,0.105
+implement,collaboration,3,0.105
+research,digital,17,0.103
+partnership,school,3,0.103
+school,enhance,3,0.103
+center,partnership,3,0.103
+center,school,3,0.103
+community,implement,6,0.102
+community,technologies,6,0.102
+access,enhance,5,0.101
+learning,enhance,5,0.101
+archives,enhance,4,0.101

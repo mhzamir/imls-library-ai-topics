@@ -1,0 +1,2501 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1139.36pt" height="1865.320547pt" viewBox="0 0 1139.36 1865.320547" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-24T07:42:07.385953</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1865.320547 
+L 1139.36 1865.320547 
+L 1139.36 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 396.483249 328.246685 
+L 352.147044 370.112126 
+" clip-path="url(#p717480f8f3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 502.667982 416.532202 
+L 426.115367 408.648943 
+" clip-path="url(#p717480f8f3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 371.878842 176.751549 
+L 328.010373 230.461213 
+" clip-path="url(#p717480f8f3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 270.025318 189.547648 
+L 328.010373 230.461213 
+" clip-path="url(#p717480f8f3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 212.710623 371.89563 
+L 280.06826 403.324107 
+" clip-path="url(#p717480f8f3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 328.010373 230.461213 
+L 332.797573 298.312359 
+" clip-path="url(#p717480f8f3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 488.10818 365.603998 
+L 426.115367 408.648943 
+" clip-path="url(#p717480f8f3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 426.115367 408.648943 
+L 467.966909 464.956061 
+" clip-path="url(#p717480f8f3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 426.115367 408.648943 
+L 408.609878 473.932363 
+" clip-path="url(#p717480f8f3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 426.115367 408.648943 
+L 352.147044 370.112126 
+" clip-path="url(#p717480f8f3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 332.797573 298.312359 
+L 352.147044 370.112126 
+" clip-path="url(#p717480f8f3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 213.11934 433.420292 
+L 280.06826 403.324107 
+" clip-path="url(#p717480f8f3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 268.337953 470.353031 
+L 280.06826 403.324107 
+" clip-path="url(#p717480f8f3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 280.06826 403.324107 
+L 352.147044 370.112126 
+" clip-path="url(#p717480f8f3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m5d2db60f67" d="M -4.743416 4.743416 
+L 4.743416 4.743416 
+L 4.743416 -4.743416 
+L -4.743416 -4.743416 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p717480f8f3)">
+     <use xlink:href="#m5d2db60f67" x="396.483249" y="328.246685" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="me02e02027a" d="M -4.743416 4.743416 
+L 4.743416 4.743416 
+L 4.743416 -4.743416 
+L -4.743416 -4.743416 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p717480f8f3)">
+     <use xlink:href="#me02e02027a" x="502.667982" y="416.532202" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="mc53b565d34" d="M -4.743416 4.743416 
+L 4.743416 4.743416 
+L 4.743416 -4.743416 
+L -4.743416 -4.743416 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p717480f8f3)">
+     <use xlink:href="#mc53b565d34" x="371.878842" y="176.751549" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <g clip-path="url(#p717480f8f3)">
+     <use xlink:href="#mc53b565d34" x="270.025318" y="189.547648" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_5">
+    <g clip-path="url(#p717480f8f3)">
+     <use xlink:href="#me02e02027a" x="212.710623" y="371.89563" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_6">
+    <defs>
+     <path id="m7f5d538bd9" d="M 0 6.123724 
+C 1.624031 6.123724 3.181764 5.47849 4.330127 4.330127 
+C 5.47849 3.181764 6.123724 1.624031 6.123724 0 
+C 6.123724 -1.624031 5.47849 -3.181764 4.330127 -4.330127 
+C 3.181764 -5.47849 1.624031 -6.123724 0 -6.123724 
+C -1.624031 -6.123724 -3.181764 -5.47849 -4.330127 -4.330127 
+C -5.47849 -3.181764 -6.123724 -1.624031 -6.123724 0 
+C -6.123724 1.624031 -5.47849 3.181764 -4.330127 4.330127 
+C -3.181764 5.47849 -1.624031 6.123724 0 6.123724 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p717480f8f3)">
+     <use xlink:href="#m7f5d538bd9" x="328.010373" y="230.461213" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_7">
+    <defs>
+     <path id="m36eaa605fa" d="M 0 4.743416 
+C 1.257969 4.743416 2.464584 4.24362 3.354102 3.354102 
+C 4.24362 2.464584 4.743416 1.257969 4.743416 0 
+C 4.743416 -1.257969 4.24362 -2.464584 3.354102 -3.354102 
+C 2.464584 -4.24362 1.257969 -4.743416 0 -4.743416 
+C -1.257969 -4.743416 -2.464584 -4.24362 -3.354102 -3.354102 
+C -4.24362 -2.464584 -4.743416 -1.257969 -4.743416 0 
+C -4.743416 1.257969 -4.24362 2.464584 -3.354102 3.354102 
+C -2.464584 4.24362 -1.257969 4.743416 0 4.743416 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p717480f8f3)">
+     <use xlink:href="#m36eaa605fa" x="488.10818" y="365.603998" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_8">
+    <defs>
+     <path id="m88c903dedf" d="M 0 7.245688 
+C 1.921579 7.245688 3.764714 6.482237 5.123475 5.123475 
+C 6.482237 3.764714 7.245688 1.921579 7.245688 0 
+C 7.245688 -1.921579 6.482237 -3.764714 5.123475 -5.123475 
+C 3.764714 -6.482237 1.921579 -7.245688 0 -7.245688 
+C -1.921579 -7.245688 -3.764714 -6.482237 -5.123475 -5.123475 
+C -6.482237 -3.764714 -7.245688 -1.921579 -7.245688 0 
+C -7.245688 1.921579 -6.482237 3.764714 -5.123475 5.123475 
+C -3.764714 6.482237 -1.921579 7.245688 0 7.245688 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p717480f8f3)">
+     <use xlink:href="#m88c903dedf" x="426.115367" y="408.648943" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_9">
+    <defs>
+     <path id="mab802522b5" d="M 0 5.477226 
+C 1.452577 5.477226 2.845856 4.900111 3.872983 3.872983 
+C 4.900111 2.845856 5.477226 1.452577 5.477226 0 
+C 5.477226 -1.452577 4.900111 -2.845856 3.872983 -3.872983 
+C 2.845856 -4.900111 1.452577 -5.477226 0 -5.477226 
+C -1.452577 -5.477226 -2.845856 -4.900111 -3.872983 -3.872983 
+C -4.900111 -2.845856 -5.477226 -1.452577 -5.477226 0 
+C -5.477226 1.452577 -4.900111 2.845856 -3.872983 3.872983 
+C -2.845856 4.900111 -1.452577 5.477226 0 5.477226 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p717480f8f3)">
+     <use xlink:href="#mab802522b5" x="332.797573" y="298.312359" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_10">
+    <g clip-path="url(#p717480f8f3)">
+     <use xlink:href="#m5d2db60f67" x="213.11934" y="433.420292" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_11">
+    <g clip-path="url(#p717480f8f3)">
+     <use xlink:href="#me02e02027a" x="268.337953" y="470.353031" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_12">
+    <defs>
+     <path id="me6ae5956bd" d="M 0 6.708204 
+C 1.779036 6.708204 3.485448 6.001385 4.743416 4.743416 
+C 6.001385 3.485448 6.708204 1.779036 6.708204 0 
+C 6.708204 -1.779036 6.001385 -3.485448 4.743416 -4.743416 
+C 3.485448 -6.001385 1.779036 -6.708204 0 -6.708204 
+C -1.779036 -6.708204 -3.485448 -6.001385 -4.743416 -4.743416 
+C -6.001385 -3.485448 -6.708204 -1.779036 -6.708204 0 
+C -6.708204 1.779036 -6.001385 3.485448 -4.743416 4.743416 
+C -3.485448 6.001385 -1.779036 6.708204 0 6.708204 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p717480f8f3)">
+     <use xlink:href="#me6ae5956bd" x="280.06826" y="403.324107" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_13">
+    <g clip-path="url(#p717480f8f3)">
+     <use xlink:href="#me02e02027a" x="408.609878" y="473.932363" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_14">
+    <g clip-path="url(#p717480f8f3)">
+     <use xlink:href="#me02e02027a" x="467.966909" y="464.956061" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_15">
+    <g clip-path="url(#p717480f8f3)">
+     <use xlink:href="#me6ae5956bd" x="352.147044" y="370.112126" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="139.68" y="132.24" transform="rotate(-0 139.68 132.24)">Connected group of 15 organizations</text>
+   </g>
+   <g id="text_2">
+    <g id="patch_2">
+     <path d="M 371.419217 315.853502 
+L 421.54728 315.853502 
+Q 421.99128 315.853502 421.99128 315.409502 
+L 421.99128 297.645455 
+Q 421.99128 297.201455 421.54728 297.201455 
+L 371.419217 297.201455 
+Q 370.975217 297.201455 370.975217 297.645455 
+L 370.975217 315.409502 
+Q 370.975217 315.853502 371.419217 315.853502 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(371.419217 304.009022)">Public Library</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(375.416374 312.891045)">Association</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_3">
+     <path d="M 467.332404 447.577432 
+L 538.00356 447.577432 
+Q 538.44756 447.577432 538.44756 447.133432 
+L 538.44756 429.369385 
+Q 538.44756 428.925385 538.00356 428.925385 
+L 467.332404 428.925385 
+Q 466.888404 428.925385 466.888404 429.369385 
+L 466.888404 447.133432 
+Q 466.888404 447.577432 467.332404 447.577432 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(467.332404 435.732952)">University of South</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(487.445373 444.614975)">Carolina</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_4">
+     <path d="M 348.125999 164.358366 
+L 395.631686 164.358366 
+Q 396.075686 164.358366 396.075686 163.914366 
+L 396.075686 146.150319 
+Q 396.075686 145.706319 395.631686 145.706319 
+L 348.125999 145.706319 
+Q 347.681999 145.706319 347.681999 146.150319 
+L 347.681999 163.914366 
+Q 347.681999 164.358366 348.125999 164.358366 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(348.125999 152.513886)">Austin Public</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(358.940983 161.395909)">Library</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_5">
+     <path d="M 232.232709 177.154465 
+L 307.817928 177.154465 
+Q 308.261928 177.154465 308.261928 176.710465 
+L 308.261928 158.946418 
+Q 308.261928 158.502418 307.817928 158.502418 
+L 232.232709 158.502418 
+Q 231.788709 158.502418 231.788709 158.946418 
+L 231.788709 176.710465 
+Q 231.788709 177.154465 232.232709 177.154465 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(232.232709 165.309985)">Navarro High School</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(257.087459 174.192008)">Library</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_6">
+     <path d="M 178.036998 392.577391 
+L 247.384248 392.577391 
+Q 247.828248 392.577391 247.828248 392.133391 
+L 247.828248 384.732813 
+Q 247.828248 384.288813 247.384248 384.288813 
+L 178.036998 384.288813 
+Q 177.592998 384.288813 177.592998 384.732813 
+L 177.592998 392.133391 
+Q 177.592998 392.577391 178.036998 392.577391 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="212.710623" y="390.355657" transform="rotate(-0 212.710623 390.355657)">Harvard University</text>
+   </g>
+   <g id="text_7">
+    <g id="patch_7">
+     <path d="M 288.350998 218.06803 
+L 367.669748 218.06803 
+Q 368.113748 218.06803 368.113748 217.62403 
+L 368.113748 199.859983 
+Q 368.113748 199.415983 367.669748 199.415983 
+L 288.350998 199.415983 
+Q 287.906998 199.415983 287.906998 199.859983 
+L 287.906998 217.62403 
+Q 287.906998 218.06803 288.350998 218.06803 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(288.350998 206.22355)">University of Texas</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(309.086608 215.105573)">at Austin</text>
+   </g>
+   <g id="text_8">
+    <g id="patch_8">
+     <path d="M 447.208148 386.285759 
+L 529.008211 386.285759 
+Q 529.452211 386.285759 529.452211 385.841759 
+L 529.452211 378.441181 
+Q 529.452211 377.997181 529.008211 377.997181 
+L 447.208148 377.997181 
+Q 446.764148 377.997181 446.764148 378.441181 
+L 446.764148 385.841759 
+Q 446.764148 386.285759 447.208148 386.285759 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="488.10818" y="384.064025" transform="rotate(-0 488.10818 384.064025)">NC State University</text>
+   </g>
+   <g id="text_9">
+    <g id="patch_9">
+     <path d="M 383.877554 429.330704 
+L 468.353179 429.330704 
+Q 468.797179 429.330704 468.797179 428.886704 
+L 468.797179 421.486126 
+Q 468.797179 421.042126 468.353179 421.042126 
+L 383.877554 421.042126 
+Q 383.433554 421.042126 383.433554 421.486126 
+L 383.433554 428.886704 
+Q 383.433554 429.330704 383.877554 429.330704 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="426.115367" y="427.10897" transform="rotate(-0 426.115367 427.10897)">American University</text>
+   </g>
+   <g id="text_10">
+    <g id="patch_10">
+     <path d="M 289.204635 285.919175 
+L 376.39051 285.919175 
+Q 376.83451 285.919175 376.83451 285.475175 
+L 376.83451 267.711128 
+Q 376.83451 267.267128 376.39051 267.267128 
+L 289.204635 267.267128 
+Q 288.760635 267.267128 288.760635 267.711128 
+L 288.760635 285.475175 
+Q 288.760635 285.919175 289.204635 285.919175 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(306.054088 274.074695)">University of</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(289.204635 282.956718)">Tennessee, Knoxville</text>
+   </g>
+   <g id="text_11">
+    <g id="patch_11">
+     <path d="M 176.506106 464.465522 
+L 249.732575 464.465522 
+Q 250.176575 464.465522 250.176575 464.021522 
+L 250.176575 446.257475 
+Q 250.176575 445.813475 249.732575 445.813475 
+L 176.506106 445.813475 
+Q 176.062106 445.813475 176.062106 446.257475 
+L 176.062106 464.021522 
+Q 176.062106 464.465522 176.506106 464.465522 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(180.518293 452.621041)">Metropolitan New</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(176.506106 461.503065)">York Library Council</text>
+   </g>
+   <g id="text_12">
+    <g id="patch_12">
+     <path d="M 237.964422 501.398261 
+L 298.711484 501.398261 
+Q 299.155484 501.398261 299.155484 500.954261 
+L 299.155484 483.190214 
+Q 299.155484 482.746214 298.711484 482.746214 
+L 237.964422 482.746214 
+Q 237.520422 482.746214 237.520422 483.190214 
+L 237.520422 500.954261 
+Q 237.520422 501.398261 237.964422 501.398261 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(244.931406 489.55378)">University of</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(237.964422 498.435804)">California, Irvine</text>
+   </g>
+   <g id="text_13">
+    <g id="patch_13">
+     <path d="M 239.2879 424.005869 
+L 320.848619 424.005869 
+Q 321.292619 424.005869 321.292619 423.561869 
+L 321.292619 416.16129 
+Q 321.292619 415.71729 320.848619 415.71729 
+L 239.2879 415.71729 
+Q 238.8439 415.71729 238.8439 416.16129 
+L 238.8439 423.561869 
+Q 238.8439 424.005869 239.2879 424.005869 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="280.06826" y="421.784134" transform="rotate(-0 280.06826 421.784134)">Stanford University</text>
+   </g>
+   <g id="text_14">
+    <g id="patch_14">
+     <path d="M 375.297737 504.977593 
+L 441.922019 504.977593 
+Q 442.366019 504.977593 442.366019 504.533593 
+L 442.366019 486.769546 
+Q 442.366019 486.325546 441.922019 486.325546 
+L 375.297737 486.325546 
+Q 374.853737 486.325546 374.853737 486.769546 
+L 374.853737 504.533593 
+Q 374.853737 504.977593 375.297737 504.977593 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(381.862925 493.133112)">North Carolina</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(375.297737 502.015136)">Central University</text>
+   </g>
+   <g id="text_15">
+    <g id="patch_15">
+     <path d="M 433.036018 504.883314 
+L 502.8978 504.883314 
+Q 503.3418 504.883314 503.3418 504.439314 
+L 503.3418 477.793244 
+Q 503.3418 477.349244 502.8978 477.349244 
+L 433.036018 477.349244 
+Q 432.592018 477.349244 432.592018 477.793244 
+L 432.592018 504.439314 
+Q 432.592018 504.883314 433.036018 504.883314 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(433.036018 484.15681)">University of North</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(433.825159 493.038834)">Carolina at Chapel</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(462.100675 501.920857)">Hill</text>
+   </g>
+   <g id="text_16">
+    <g id="patch_16">
+     <path d="M 320.390059 410.039379 
+L 383.904028 410.039379 
+Q 384.348028 410.039379 384.348028 409.595379 
+L 384.348028 382.949309 
+Q 384.348028 382.505309 383.904028 382.505309 
+L 320.390059 382.505309 
+Q 319.946059 382.505309 319.946059 382.949309 
+L 319.946059 409.595379 
+Q 319.946059 410.039379 320.390059 410.039379 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(325.403559 389.312876)">University of</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(320.390059 398.194899)">Illinois Urbana-</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(328.749169 407.076922)">Champaign</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_15">
+    <path d="M 882.962555 314.854797 
+L 839.819642 305.788459 
+" clip-path="url(#p9a5a59c534)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 882.962555 314.854797 
+L 925.244782 320.613684 
+" clip-path="url(#p9a5a59c534)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 839.819642 305.788459 
+L 794.910843 286.282957 
+" clip-path="url(#p9a5a59c534)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 703.909622 322.610908 
+L 753.485044 330.595621 
+" clip-path="url(#p9a5a59c534)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 703.909622 322.610908 
+L 696.831907 241.566367 
+" clip-path="url(#p9a5a59c534)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 703.909622 322.610908 
+L 693.548465 403.770523 
+" clip-path="url(#p9a5a59c534)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 703.909622 322.610908 
+L 663.373322 281.003039 
+" clip-path="url(#p9a5a59c534)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 703.909622 322.610908 
+L 661.79703 358.386673 
+" clip-path="url(#p9a5a59c534)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 794.910843 286.282957 
+L 753.485044 330.595621 
+" clip-path="url(#p9a5a59c534)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 794.910843 286.282957 
+L 798.79158 205.06852 
+" clip-path="url(#p9a5a59c534)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 925.244782 320.613684 
+L 967.144365 324.971815 
+" clip-path="url(#p9a5a59c534)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 753.485044 330.595621 
+L 764.305423 410.556285 
+" clip-path="url(#p9a5a59c534)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_16">
+    <defs>
+     <path id="m3cf0413645" d="M -5.477226 5.477226 
+L 5.477226 5.477226 
+L 5.477226 -5.477226 
+L -5.477226 -5.477226 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p9a5a59c534)">
+     <use xlink:href="#m3cf0413645" x="882.962555" y="314.854797" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_17">
+    <g clip-path="url(#p9a5a59c534)">
+     <use xlink:href="#mab802522b5" x="839.819642" y="305.788459" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_18">
+    <g clip-path="url(#p9a5a59c534)">
+     <use xlink:href="#m88c903dedf" x="703.909622" y="322.610908" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_19">
+    <defs>
+     <path id="m7937024db6" d="M 0 6.123724 
+C 1.624031 6.123724 3.181764 5.47849 4.330127 4.330127 
+C 5.47849 3.181764 6.123724 1.624031 6.123724 0 
+C 6.123724 -1.624031 5.47849 -3.181764 4.330127 -4.330127 
+C 3.181764 -5.47849 1.624031 -6.123724 0 -6.123724 
+C -1.624031 -6.123724 -3.181764 -5.47849 -4.330127 -4.330127 
+C -5.47849 -3.181764 -6.123724 -1.624031 -6.123724 0 
+C -6.123724 1.624031 -5.47849 3.181764 -4.330127 4.330127 
+C -3.181764 5.47849 -1.624031 6.123724 0 6.123724 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p9a5a59c534)">
+     <use xlink:href="#m7937024db6" x="794.910843" y="286.282957" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_20">
+    <defs>
+     <path id="m2f8fb5b647" d="M 0 5.477226 
+C 1.452577 5.477226 2.845856 4.900111 3.872983 3.872983 
+C 4.900111 2.845856 5.477226 1.452577 5.477226 0 
+C 5.477226 -1.452577 4.900111 -2.845856 3.872983 -3.872983 
+C 2.845856 -4.900111 1.452577 -5.477226 0 -5.477226 
+C -1.452577 -5.477226 -2.845856 -4.900111 -3.872983 -3.872983 
+C -4.900111 -2.845856 -5.477226 -1.452577 -5.477226 0 
+C -5.477226 1.452577 -4.900111 2.845856 -3.872983 3.872983 
+C -2.845856 4.900111 -1.452577 5.477226 0 5.477226 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p9a5a59c534)">
+     <use xlink:href="#m2f8fb5b647" x="925.244782" y="320.613684" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_21">
+    <g clip-path="url(#p9a5a59c534)">
+     <use xlink:href="#m5d2db60f67" x="696.831907" y="241.566367" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_22">
+    <g clip-path="url(#p9a5a59c534)">
+     <use xlink:href="#m7f5d538bd9" x="753.485044" y="330.595621" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_23">
+    <g clip-path="url(#p9a5a59c534)">
+     <use xlink:href="#mc53b565d34" x="663.373322" y="281.003039" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_24">
+    <g clip-path="url(#p9a5a59c534)">
+     <use xlink:href="#mc53b565d34" x="693.548465" y="403.770523" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_25">
+    <g clip-path="url(#p9a5a59c534)">
+     <use xlink:href="#me02e02027a" x="798.79158" y="205.06852" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_26">
+    <g clip-path="url(#p9a5a59c534)">
+     <use xlink:href="#m5d2db60f67" x="967.144365" y="324.971815" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_27">
+    <g clip-path="url(#p9a5a59c534)">
+     <use xlink:href="#me02e02027a" x="764.305423" y="410.556285" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_28">
+    <g clip-path="url(#p9a5a59c534)">
+     <use xlink:href="#mc53b565d34" x="661.79703" y="358.386673" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="596.461395" y="132.24" transform="rotate(-0 596.461395 132.24)">Connected group of 13 organizations</text>
+   </g>
+   <g id="text_18">
+    <g id="patch_17">
+     <path d="M 863.44332 355.339018 
+L 902.481789 355.339018 
+Q 902.925789 355.339018 902.925789 354.895018 
+L 902.925789 337.130971 
+Q 902.925789 336.686971 902.481789 336.686971 
+L 863.44332 336.686971 
+Q 862.99932 336.686971 862.99932 337.130971 
+L 862.99932 354.895018 
+Q 862.99932 355.339018 863.44332 355.339018 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(863.44332 343.494537)">Ohio State</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(864.298367 352.376561)">University</text>
+   </g>
+   <g id="text_19">
+    <g id="patch_18">
+     <path d="M 802.26522 335.90921 
+L 877.374064 335.90921 
+Q 877.818064 335.90921 877.818064 335.46521 
+L 877.818064 328.064632 
+Q 877.818064 327.620632 877.374064 327.620632 
+L 802.26522 327.620632 
+Q 801.82122 327.620632 801.82122 328.064632 
+L 801.82122 335.46521 
+Q 801.82122 335.90921 802.26522 335.90921 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="839.819642" y="333.687476" transform="rotate(-0 839.819642 333.687476)">Purdue University</text>
+   </g>
+   <g id="text_20">
+    <g id="patch_19">
+     <path d="M 672.587966 363.095128 
+L 735.231278 363.095128 
+Q 735.675278 363.095128 735.675278 362.651128 
+L 735.675278 344.887081 
+Q 735.675278 344.443081 735.231278 344.443081 
+L 672.587966 344.443081 
+Q 672.143966 344.443081 672.143966 344.887081 
+L 672.143966 362.651128 
+Q 672.143966 363.095128 672.587966 363.095128 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(672.587966 351.250648)">Michigan State</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(682.605716 360.132671)">University</text>
+   </g>
+   <g id="text_21">
+    <g id="patch_20">
+     <path d="M 759.941796 264.450783 
+L 829.879889 264.450783 
+Q 830.323889 264.450783 830.323889 264.006783 
+L 830.323889 246.242737 
+Q 830.323889 245.798737 829.879889 245.798737 
+L 759.941796 245.798737 
+Q 759.497796 245.798737 759.497796 246.242737 
+L 759.497796 264.006783 
+Q 759.497796 264.450783 759.941796 264.450783 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(759.941796 252.606303)">Haan Museum of</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(771.611249 261.488326)">Indiana Art</text>
+   </g>
+   <g id="text_22">
+    <g id="patch_21">
+     <path d="M 882.171001 361.097904 
+L 968.318563 361.097904 
+Q 968.762563 361.097904 968.762563 360.653904 
+L 968.762563 342.889858 
+Q 968.762563 342.445858 968.318563 342.445858 
+L 882.171001 342.445858 
+Q 881.727001 342.445858 881.727001 342.889858 
+L 881.727001 360.653904 
+Q 881.727001 361.097904 882.171001 361.097904 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(904.745048 349.253424)">Columbus</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(882.171001 358.135447)">Metropolitan Library</text>
+   </g>
+   <g id="text_23">
+    <g id="patch_22">
+     <path d="M 658.986111 219.734194 
+L 734.677704 219.734194 
+Q 735.121704 219.734194 735.121704 219.290194 
+L 735.121704 201.526147 
+Q 735.121704 201.082147 734.677704 201.082147 
+L 658.986111 201.082147 
+Q 658.542111 201.082147 658.542111 201.526147 
+L 658.542111 219.290194 
+Q 658.542111 219.734194 658.986111 219.734194 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(660.832642 207.889714)">Young Adult Library</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(658.986111 216.771737)">Services Association</text>
+   </g>
+   <g id="text_24">
+    <g id="patch_23">
+     <path d="M 715.338044 360.716373 
+L 791.632044 360.716373 
+Q 792.076044 360.716373 792.076044 360.272373 
+L 792.076044 352.871795 
+Q 792.076044 352.427795 791.632044 352.427795 
+L 715.338044 352.427795 
+Q 714.894044 352.427795 714.894044 352.871795 
+L 714.894044 360.272373 
+Q 714.894044 360.716373 715.338044 360.716373 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="753.485044" y="358.494639" transform="rotate(-0 753.485044 358.494639)">Indiana University</text>
+   </g>
+   <g id="text_25">
+    <g id="patch_24">
+     <path d="M 629.821838 259.170865 
+L 696.924806 259.170865 
+Q 697.368806 259.170865 697.368806 258.726865 
+L 697.368806 240.962819 
+Q 697.368806 240.518819 696.924806 240.518819 
+L 629.821838 240.518819 
+Q 629.377838 240.518819 629.377838 240.962819 
+L 629.377838 258.726865 
+Q 629.377838 259.170865 629.821838 259.170865 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(629.821838 247.326385)">San Diego Central</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(650.435463 256.208408)">Library</text>
+   </g>
+   <g id="text_26">
+    <g id="patch_25">
+     <path d="M 666.145918 444.254743 
+L 720.951012 444.254743 
+Q 721.395012 444.254743 721.395012 443.810743 
+L 721.395012 426.046696 
+Q 721.395012 425.602696 720.951012 425.602696 
+L 666.145918 425.602696 
+Q 665.701918 425.602696 665.701918 426.046696 
+L 665.701918 443.810743 
+Q 665.701918 444.254743 666.145918 444.254743 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(670.884231 432.410263)">Capital Area</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(666.145918 441.292286)">District Library</text>
+   </g>
+   <g id="text_27">
+    <g id="patch_26">
+     <path d="M 761.267221 183.236347 
+L 836.31594 183.236347 
+Q 836.75994 183.236347 836.75994 182.792347 
+L 836.75994 165.0283 
+Q 836.75994 164.5843 836.31594 164.5843 
+L 761.267221 164.5843 
+Q 760.823221 164.5843 760.823221 165.0283 
+L 760.823221 182.792347 
+Q 760.823221 183.236347 761.267221 183.236347 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(761.267221 171.391866)">Ivy Tech Community</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(784.985955 180.27389)">College</text>
+   </g>
+   <g id="text_28">
+    <g id="patch_27">
+     <path d="M 936.763896 365.456036 
+L 997.524834 365.456036 
+Q 997.968834 365.456036 997.968834 365.012036 
+L 997.968834 347.247989 
+Q 997.968834 346.803989 997.524834 346.803989 
+L 936.763896 346.803989 
+Q 936.319896 346.803989 936.319896 347.247989 
+L 936.319896 365.012036 
+Q 936.319896 365.456036 936.763896 365.456036 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(936.763896 353.611555)">Aspyr Workforce</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(947.554599 362.493579)">Innovation</text>
+   </g>
+   <g id="text_29">
+    <g id="patch_28">
+     <path d="M 741.769532 451.040505 
+L 786.841313 451.040505 
+Q 787.285313 451.040505 787.285313 450.596505 
+L 787.285313 432.832458 
+Q 787.285313 432.388458 786.841313 432.388458 
+L 741.769532 432.388458 
+Q 741.325532 432.388458 741.325532 432.832458 
+L 741.325532 450.596505 
+Q 741.325532 451.040505 741.769532 451.040505 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(741.769532 439.196025)">Binghamton</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(745.641235 448.078048)">University</text>
+   </g>
+   <g id="text_30">
+    <g id="patch_29">
+     <path d="M 635.376718 398.870893 
+L 688.217343 398.870893 
+Q 688.661343 398.870893 688.661343 398.426893 
+L 688.661343 380.662847 
+Q 688.661343 380.218847 688.217343 380.218847 
+L 635.376718 380.218847 
+Q 634.932718 380.218847 634.932718 380.662847 
+L 634.932718 398.426893 
+Q 634.932718 398.870893 635.376718 398.870893 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(635.376718 387.026413)">Carroll County</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(636.732999 395.908436)">Public Library</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="line2d_27">
+    <path d="M 391.43071 758.902177 
+L 444.274466 707.034988 
+" clip-path="url(#paf8eea4f68)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 391.43071 758.902177 
+L 335.299656 810.06762 
+" clip-path="url(#paf8eea4f68)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 335.299656 810.06762 
+L 342.484811 887.66502 
+" clip-path="url(#paf8eea4f68)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 335.299656 810.06762 
+L 264.367213 781.619222 
+" clip-path="url(#paf8eea4f68)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 440.048448 633.110523 
+L 444.274466 707.034988 
+" clip-path="url(#paf8eea4f68)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 444.274466 707.034988 
+L 518.046498 711.944358 
+" clip-path="url(#paf8eea4f68)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 197.332107 758.112672 
+L 264.367213 781.619222 
+" clip-path="url(#paf8eea4f68)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 342.484811 887.66502 
+L 394.437261 940.720118 
+" clip-path="url(#paf8eea4f68)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 342.484811 887.66502 
+L 292.80295 942.852151 
+" clip-path="url(#paf8eea4f68)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_29">
+    <g clip-path="url(#paf8eea4f68)">
+     <use xlink:href="#mab802522b5" x="391.43071" y="758.902177" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_30">
+    <defs>
+     <path id="me0be1a12f3" d="M -6.123724 6.123724 
+L 6.123724 6.123724 
+L 6.123724 -6.123724 
+L -6.123724 -6.123724 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#paf8eea4f68)">
+     <use xlink:href="#me0be1a12f3" x="335.299656" y="810.06762" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_31">
+    <g clip-path="url(#paf8eea4f68)">
+     <use xlink:href="#me02e02027a" x="440.048448" y="633.110523" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_32">
+    <g clip-path="url(#paf8eea4f68)">
+     <use xlink:href="#m7f5d538bd9" x="444.274466" y="707.034988" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_33">
+    <g clip-path="url(#paf8eea4f68)">
+     <use xlink:href="#mc53b565d34" x="197.332107" y="758.112672" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_34">
+    <g clip-path="url(#paf8eea4f68)">
+     <use xlink:href="#m7f5d538bd9" x="342.484811" y="887.66502" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_35">
+    <g clip-path="url(#paf8eea4f68)">
+     <use xlink:href="#mab802522b5" x="264.367213" y="781.619222" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_36">
+    <g clip-path="url(#paf8eea4f68)">
+     <use xlink:href="#me02e02027a" x="292.80295" y="942.852151" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_37">
+    <g clip-path="url(#paf8eea4f68)">
+     <use xlink:href="#me02e02027a" x="518.046498" y="711.944358" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_38">
+    <g clip-path="url(#paf8eea4f68)">
+     <use xlink:href="#m36eaa605fa" x="394.437261" y="940.720118" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="139.68" y="592.478049" transform="rotate(-0 139.68 592.478049)">Connected group of 10 organizations</text>
+   </g>
+   <g id="text_32">
+    <g id="patch_30">
+     <path d="M 357.480897 747.802019 
+L 425.380522 747.802019 
+Q 425.824522 747.802019 425.824522 747.358019 
+L 425.824522 729.593972 
+Q 425.824522 729.149972 425.380522 729.149972 
+L 357.480897 729.149972 
+Q 357.036897 729.149972 357.036897 729.593972 
+L 357.036897 747.358019 
+Q 357.036897 747.802019 357.480897 747.802019 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(357.480897 735.957539)">Northern Illinois</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(370.126804 744.839562)">University</text>
+   </g>
+   <g id="text_33">
+    <g id="patch_31">
+     <path d="M 310.107859 839.819825 
+L 360.491452 839.819825 
+Q 360.935452 839.819825 360.935452 839.375825 
+L 360.935452 821.611778 
+Q 360.935452 821.167778 360.491452 821.167778 
+L 310.107859 821.167778 
+Q 309.663859 821.167778 309.663859 821.611778 
+L 309.663859 839.375825 
+Q 309.663859 839.819825 310.107859 839.819825 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(310.107859 827.975345)">Old Dominion</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(316.635468 836.857368)">University</text>
+   </g>
+   <g id="text_34">
+    <g id="patch_32">
+     <path d="M 412.262026 622.010365 
+L 467.83487 622.010365 
+Q 468.27887 622.010365 468.27887 621.566365 
+L 468.27887 603.802318 
+Q 468.27887 603.358318 467.83487 603.358318 
+L 412.262026 603.358318 
+Q 411.818026 603.358318 411.818026 603.802318 
+L 411.818026 621.566365 
+Q 411.818026 622.010365 412.262026 622.010365 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(416.641901 610.165885)">University of</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(412.262026 619.047908)">Illinois Chicago</text>
+   </g>
+   <g id="text_35">
+    <g id="patch_33">
+     <path d="M 404.377482 695.93483 
+L 484.171451 695.93483 
+Q 484.615451 695.93483 484.615451 695.49083 
+L 484.615451 677.727361 
+Q 484.615451 677.283361 484.171451 677.283361 
+L 404.377482 677.283361 
+Q 403.933482 677.283361 403.933482 677.727361 
+L 403.933482 695.49083 
+Q 403.933482 695.93483 404.377482 695.93483 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(404.377482 684.090928)">University of North</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(432.646638 692.972373)">Texas</text>
+   </g>
+   <g id="text_36">
+    <g id="patch_34">
+     <path d="M 167.619951 747.012514 
+L 227.044263 747.012514 
+Q 227.488263 747.012514 227.488263 746.568514 
+L 227.488263 739.167936 
+Q 227.488263 738.723936 227.044263 738.723936 
+L 167.619951 738.723936 
+Q 167.175951 738.723936 167.175951 739.167936 
+L 167.175951 746.568514 
+Q 167.175951 747.012514 167.619951 747.012514 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="197.332107" y="744.790779" transform="rotate(-0 197.332107 744.790779)">Internet Archive</text>
+   </g>
+   <g id="text_37">
+    <g id="patch_35">
+     <path d="M 315.619342 907.053757 
+L 369.35028 907.053757 
+Q 369.79428 907.053757 369.79428 906.609757 
+L 369.79428 899.209179 
+Q 369.79428 898.765179 369.35028 898.765179 
+L 315.619342 898.765179 
+Q 315.175342 898.765179 315.175342 899.209179 
+L 315.175342 906.609757 
+Q 315.175342 907.053757 315.619342 907.053757 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="342.484811" y="904.832022" transform="rotate(-0 342.484811 904.832022)">Virginia Tech</text>
+   </g>
+   <g id="text_38">
+    <g id="patch_36">
+     <path d="M 226.670573 770.519064 
+L 302.063854 770.519064 
+Q 302.507854 770.519064 302.507854 770.075064 
+L 302.507854 752.311017 
+Q 302.507854 751.867017 302.063854 751.867017 
+L 226.670573 751.867017 
+Q 226.226573 751.867017 226.226573 752.311017 
+L 226.226573 770.075064 
+Q 226.226573 770.519064 226.670573 770.519064 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(226.670573 758.674584)">College of William</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(244.884401 767.556607)">and Mary</text>
+   </g>
+   <g id="text_39">
+    <g id="patch_37">
+     <path d="M 269.396403 981.486379 
+L 316.209497 981.486379 
+Q 316.653497 981.486379 316.653497 981.042379 
+L 316.653497 954.396309 
+Q 316.653497 953.952309 316.209497 953.952309 
+L 269.396403 953.952309 
+Q 268.952403 953.952309 268.952403 954.396309 
+L 268.952403 981.042379 
+Q 268.952403 981.486379 269.396403 981.486379 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(269.396403 960.759875)">University of</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(274.057247 969.641899)">California,</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(275.635528 978.523922)">Riverside</text>
+   </g>
+   <g id="text_40">
+    <g id="patch_38">
+     <path d="M 489.776185 700.8442 
+L 546.31681 700.8442 
+Q 546.76081 700.8442 546.76081 700.4002 
+L 546.76081 682.636731 
+Q 546.76081 682.192731 546.31681 682.192731 
+L 489.776185 682.192731 
+Q 489.332185 682.192731 489.332185 682.636731 
+L 489.332185 700.4002 
+Q 489.332185 700.8442 489.776185 700.8442 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(489.776185 688.999719)">Texas Woman's</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(499.38231 697.881743)">University</text>
+   </g>
+   <g id="text_41">
+    <g id="patch_39">
+     <path d="M 365.705027 970.472323 
+L 423.169496 970.472323 
+Q 423.613496 970.472323 423.613496 970.028323 
+L 423.613496 952.264276 
+Q 423.613496 951.820276 423.169496 951.820276 
+L 365.705027 951.820276 
+Q 365.261027 951.820276 365.261027 952.264276 
+L 365.261027 970.028323 
+Q 365.261027 970.472323 365.705027 970.472323 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(365.705027 958.627842)">Northwestern</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(373.133355 967.509866)">University</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="line2d_36">
+    <path d="M 970.604436 797.406628 
+L 864.384874 777.637863 
+" clip-path="url(#p98549bb418)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 895.598354 645.211821 
+L 864.384874 777.637863 
+" clip-path="url(#p98549bb418)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_38">
+    <path d="M 658.33696 739.28988 
+L 757.999904 757.838245 
+" clip-path="url(#p98549bb418)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_39">
+    <path d="M 864.384874 777.637863 
+L 757.999904 757.838245 
+" clip-path="url(#p98549bb418)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_40">
+    <path d="M 864.384874 777.637863 
+L 863.821191 915.768294 
+" clip-path="url(#p98549bb418)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_39">
+    <g clip-path="url(#p98549bb418)">
+     <use xlink:href="#m5d2db60f67" x="970.604436" y="797.406628" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_40">
+    <g clip-path="url(#p98549bb418)">
+     <use xlink:href="#me02e02027a" x="895.598354" y="645.211821" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_41">
+    <g clip-path="url(#p98549bb418)">
+     <use xlink:href="#m5d2db60f67" x="658.33696" y="739.28988" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_42">
+    <g clip-path="url(#p98549bb418)">
+     <use xlink:href="#me6ae5956bd" x="864.384874" y="777.637863" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_43">
+    <g clip-path="url(#p98549bb418)">
+     <use xlink:href="#me02e02027a" x="863.821191" y="915.768294" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_44">
+    <g clip-path="url(#p98549bb418)">
+     <use xlink:href="#mab802522b5" x="757.999904" y="757.838245" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="596.461395" y="592.478049" transform="rotate(-0 596.461395 592.478049)">Connected group of 6 organizations</text>
+   </g>
+   <g id="text_43">
+    <g id="patch_40">
+     <path d="M 929.190451 840.074623 
+L 1012.01842 840.074623 
+Q 1012.46242 840.074623 1012.46242 839.630623 
+L 1012.46242 812.984552 
+Q 1012.46242 812.540552 1012.01842 812.540552 
+L 929.190451 812.540552 
+Q 928.746451 812.540552 928.746451 812.984552 
+L 928.746451 839.630623 
+Q 928.746451 840.074623 929.190451 840.074623 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(951.940248 819.348119)">University</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(942.483858 828.230142)">Corporation for</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(929.190451 837.112166)">Atmospheric Research</text>
+   </g>
+   <g id="text_44">
+    <g id="patch_41">
+     <path d="M 857.557729 630.077897 
+L 933.638979 630.077897 
+Q 934.082979 630.077897 934.082979 629.633897 
+L 934.082979 622.233319 
+Q 934.082979 621.789319 933.638979 621.789319 
+L 857.557729 621.789319 
+Q 857.113729 621.789319 857.113729 622.233319 
+L 857.113729 629.633897 
+Q 857.113729 630.077897 857.557729 630.077897 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="895.598354" y="627.856163" transform="rotate(-0 895.598354 627.856163)">University of Denver</text>
+   </g>
+   <g id="text_45">
+    <g id="patch_42">
+     <path d="M 621.39535 724.155956 
+L 695.278569 724.155956 
+Q 695.722569 724.155956 695.722569 723.711956 
+L 695.722569 688.183862 
+Q 695.722569 687.739862 695.278569 687.739862 
+L 621.39535 687.739862 
+Q 620.95135 687.739862 620.95135 688.183862 
+L 620.95135 723.711956 
+Q 620.95135 724.155956 621.39535 724.155956 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(629.460772 694.547428)">Institute for the</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(621.39535 703.429452)">Study of Knowledge</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(629.414522 712.311475)">Management in</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(639.916163 721.193499)">Education</text>
+   </g>
+   <g id="text_46">
+    <g id="patch_43">
+     <path d="M 822.855843 801.060365 
+L 905.913905 801.060365 
+Q 906.357905 801.060365 906.357905 800.616365 
+L 906.357905 793.215787 
+Q 906.357905 792.771787 905.913905 792.771787 
+L 822.855843 792.771787 
+Q 822.411843 792.771787 822.411843 793.215787 
+L 822.411843 800.616365 
+Q 822.411843 801.060365 822.855843 801.060365 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="864.384874" y="798.838631" transform="rotate(-0 864.384874 798.838631)">Syracuse University</text>
+   </g>
+   <g id="text_47">
+    <g id="patch_44">
+     <path d="M 836.310534 949.554265 
+L 891.331847 949.554265 
+Q 891.775847 949.554265 891.775847 949.110265 
+L 891.775847 931.346218 
+Q 891.775847 930.902218 891.331847 930.902218 
+L 836.310534 930.902218 
+Q 835.866534 930.902218 835.866534 931.346218 
+L 835.866534 949.110265 
+Q 835.866534 949.554265 836.310534 949.554265 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(836.310534 937.709784)">Colorado State</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(845.157003 946.591808)">University</text>
+   </g>
+   <g id="text_48">
+    <g id="patch_45">
+     <path d="M 731.256419 742.70432 
+L 784.743388 742.70432 
+Q 785.187388 742.70432 785.187388 742.26032 
+L 785.187388 724.496274 
+Q 785.187388 724.052274 784.743388 724.052274 
+L 731.256419 724.052274 
+Q 730.812419 724.052274 730.812419 724.496274 
+L 730.812419 742.26032 
+Q 730.812419 742.70432 731.256419 742.70432 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(731.256419 730.85984)">University of</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(741.792169 739.741863)">Virginia</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="line2d_41">
+    <path d="M 310.470698 1176.302147 
+L 243.493932 1143.73229 
+" clip-path="url(#pdc0fdb54e8)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_42">
+    <path d="M 277.62033 1079.810345 
+L 243.493932 1143.73229 
+" clip-path="url(#pdc0fdb54e8)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_43">
+    <path d="M 176.517209 1111.162461 
+L 243.493932 1143.73229 
+" clip-path="url(#pdc0fdb54e8)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_44">
+    <path d="M 209.367601 1207.654237 
+L 243.493932 1143.73229 
+" clip-path="url(#pdc0fdb54e8)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_45">
+    <defs>
+     <path id="m857697bfef" d="M -4.472136 4.472136 
+L 4.472136 4.472136 
+L 4.472136 -4.472136 
+L -4.472136 -4.472136 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#pdc0fdb54e8)">
+     <use xlink:href="#m857697bfef" x="310.470698" y="1176.302147" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_46">
+    <g clip-path="url(#pdc0fdb54e8)">
+     <use xlink:href="#m857697bfef" x="277.62033" y="1079.810345" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_47">
+    <g clip-path="url(#pdc0fdb54e8)">
+     <use xlink:href="#m857697bfef" x="176.517209" y="1111.162461" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_48">
+    <g clip-path="url(#pdc0fdb54e8)">
+     <use xlink:href="#m857697bfef" x="209.367601" y="1207.654237" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_49">
+    <defs>
+     <path id="mf6207669a9" d="M 0 6.519202 
+C 1.728913 6.519202 3.387246 5.832298 4.609772 4.609772 
+C 5.832298 3.387246 6.519202 1.728913 6.519202 0 
+C 6.519202 -1.728913 5.832298 -3.387246 4.609772 -4.609772 
+C 3.387246 -5.832298 1.728913 -6.519202 0 -6.519202 
+C -1.728913 -6.519202 -3.387246 -5.832298 -4.609772 -4.609772 
+C -5.832298 -3.387246 -6.519202 -1.728913 -6.519202 0 
+C -6.519202 1.728913 -5.832298 3.387246 -4.609772 4.609772 
+C -3.387246 5.832298 -1.728913 6.519202 0 6.519202 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#pdc0fdb54e8)">
+     <use xlink:href="#mf6207669a9" x="243.493932" y="1143.73229" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_49">
+    <g id="patch_46">
+     <path d="M 281.41876 1199.426062 
+L 339.522635 1199.426062 
+Q 339.930635 1199.426062 339.930635 1199.018062 
+L 339.930635 1182.694344 
+Q 339.930635 1182.286344 339.522635 1182.286344 
+L 281.41876 1182.286344 
+Q 281.01076 1182.286344 281.01076 1182.694344 
+L 281.01076 1199.018062 
+Q 281.01076 1199.426062 281.41876 1199.426062 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(281.41876 1188.541945)">Libraries Without</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(297.299948 1196.703805)">Borders</text>
+   </g>
+   <g id="text_50">
+    <g id="patch_47">
+     <path d="M 245.26508 1073.826149 
+L 309.97558 1073.826149 
+Q 310.38358 1073.826149 310.38358 1073.418149 
+L 310.38358 1057.09443 
+Q 310.38358 1056.68643 309.97558 1056.68643 
+L 245.26508 1056.68643 
+Q 244.85708 1056.68643 244.85708 1057.09443 
+L 244.85708 1073.418149 
+Q 244.85708 1073.826149 245.26508 1073.826149 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(245.26508 1062.942032)">Puerto Rico Library</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(258.26158 1071.103891)">Association</text>
+   </g>
+   <g id="text_51">
+    <g id="patch_48">
+     <path d="M 144.512584 1105.178264 
+L 208.521834 1105.178264 
+Q 208.929834 1105.178264 208.929834 1104.770264 
+L 208.929834 1072.123358 
+Q 208.929834 1071.715358 208.521834 1071.715358 
+L 144.512584 1071.715358 
+Q 144.104584 1071.715358 144.104584 1072.123358 
+L 144.104584 1104.770264 
+Q 144.104584 1105.178264 144.512584 1105.178264 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(157.131366 1077.97096)">Puerto Rico</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(146.561084 1086.132819)">Conservation and</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(144.512584 1094.294678)">Restoration Center</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(159.384928 1102.456007)">(CENCOR)</text>
+   </g>
+   <g id="text_52">
+    <g id="patch_49">
+     <path d="M 184.435507 1238.940011 
+L 234.299694 1238.940011 
+Q 234.707694 1238.940011 234.707694 1238.532011 
+L 234.707694 1214.046433 
+Q 234.707694 1213.638433 234.299694 1213.638433 
+L 184.435507 1213.638433 
+Q 184.027507 1213.638433 184.027507 1214.046433 
+L 184.027507 1238.532011 
+Q 184.027507 1238.940011 184.435507 1238.940011 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(189.981757 1219.894034)">Puerto Rico</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(184.435507 1228.055894)">Department of</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(192.440382 1236.217753)">Education</text>
+   </g>
+   <g id="text_53">
+    <g id="patch_50">
+     <path d="M 210.6324 1166.855673 
+L 276.355463 1166.855673 
+Q 276.763463 1166.855673 276.763463 1166.447673 
+L 276.763463 1150.124486 
+Q 276.763463 1149.716486 276.355463 1149.716486 
+L 210.6324 1149.716486 
+Q 210.2244 1149.716486 210.2244 1150.124486 
+L 210.2244 1166.447673 
+Q 210.2244 1166.855673 210.6324 1166.855673 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(210.6324 1155.971556)">COBIMET (Puerto</text>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(233.804994 1164.133416)">Rico)</text>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="line2d_45">
+    <path d="M 535.376153 1084.029194 
+L 471.884652 1122.382286 
+" clip-path="url(#p8cebf10b3f)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_46">
+    <path d="M 471.884652 1122.382286 
+L 471.884655 1199.088695 
+" clip-path="url(#p8cebf10b3f)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_47">
+    <path d="M 471.884652 1122.382286 
+L 408.393149 1084.029199 
+" clip-path="url(#p8cebf10b3f)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_50">
+    <defs>
+     <path id="m3c67393d7b" d="M -4.472136 4.472136 
+L 4.472136 4.472136 
+L 4.472136 -4.472136 
+L -4.472136 -4.472136 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p8cebf10b3f)">
+     <use xlink:href="#m3c67393d7b" x="535.376153" y="1084.029194" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_51">
+    <defs>
+     <path id="mb6a89b5026" d="M 0 5.91608 
+C 1.568963 5.91608 3.073876 5.292724 4.1833 4.1833 
+C 5.292724 3.073876 5.91608 1.568963 5.91608 0 
+C 5.91608 -1.568963 5.292724 -3.073876 4.1833 -4.1833 
+C 3.073876 -5.292724 1.568963 -5.91608 0 -5.91608 
+C -1.568963 -5.91608 -3.073876 -5.292724 -4.1833 -4.1833 
+C -5.292724 -3.073876 -5.91608 -1.568963 -5.91608 0 
+C -5.91608 1.568963 -5.292724 3.073876 -4.1833 4.1833 
+C -3.073876 5.292724 -1.568963 5.91608 0 5.91608 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p8cebf10b3f)">
+     <use xlink:href="#mb6a89b5026" x="471.884652" y="1122.382286" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_52">
+    <g clip-path="url(#p8cebf10b3f)">
+     <use xlink:href="#m857697bfef" x="408.393149" y="1084.029199" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_53">
+    <g clip-path="url(#p8cebf10b3f)">
+     <use xlink:href="#m3c67393d7b" x="471.884655" y="1199.088695" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_54">
+    <g id="patch_51">
+     <path d="M 510.472216 1076.766559 
+L 560.280091 1076.766559 
+Q 560.688091 1076.766559 560.688091 1076.358559 
+L 560.688091 1060.035371 
+Q 560.688091 1059.627371 560.280091 1059.627371 
+L 510.472216 1059.627371 
+Q 510.064216 1059.627371 510.064216 1060.035371 
+L 510.064216 1076.358559 
+Q 510.064216 1076.766559 510.472216 1076.766559 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(510.472216 1065.882441)">Montana State</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(523.487309 1074.044301)">Library</text>
+   </g>
+   <g id="text_55">
+    <g id="patch_52">
+     <path d="M 439.131496 1146.784108 
+L 504.637808 1146.784108 
+Q 505.045808 1146.784108 505.045808 1146.376108 
+L 505.045808 1130.052921 
+Q 505.045808 1129.644921 504.637808 1129.644921 
+L 439.131496 1129.644921 
+Q 438.723496 1129.644921 438.723496 1130.052921 
+L 438.723496 1146.376108 
+Q 438.723496 1146.784108 439.131496 1146.784108 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(439.131496 1135.899991)">New Jersey State</text>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(458.254902 1144.061851)">Library</text>
+   </g>
+   <g id="text_56">
+    <g id="patch_53">
+     <path d="M 380.101962 1076.766563 
+L 436.684337 1076.766563 
+Q 437.092337 1076.766563 437.092337 1076.358563 
+L 437.092337 1060.034845 
+Q 437.092337 1059.626845 436.684337 1059.626845 
+L 380.101962 1059.626845 
+Q 379.693962 1059.626845 379.693962 1060.034845 
+L 379.693962 1076.358563 
+Q 379.693962 1076.766563 380.101962 1076.766563 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(380.101962 1065.882446)">InnovateUS (The</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(394.202931 1074.044306)">GovLab)</text>
+   </g>
+   <g id="text_57">
+    <g id="patch_54">
+     <path d="M 439.267499 1223.491049 
+L 504.501811 1223.491049 
+Q 504.909811 1223.491049 504.909811 1223.083049 
+L 504.909811 1206.759331 
+Q 504.909811 1206.351331 504.501811 1206.351331 
+L 439.267499 1206.351331 
+Q 438.859499 1206.351331 438.859499 1206.759331 
+L 438.859499 1223.083049 
+Q 438.859499 1223.491049 439.267499 1223.491049 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(439.267499 1212.606932)">Hawaii State Public</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(446.236436 1220.768792)">Library System</text>
+   </g>
+  </g>
+  <g id="axes_7">
+   <g id="line2d_48">
+    <path d="M 767.208293 1190.805421 
+L 699.905041 1140.304812 
+" clip-path="url(#pc6fb0375a9)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_49">
+    <path d="M 633.342405 1088.109015 
+L 699.905041 1140.304812 
+" clip-path="url(#pc6fb0375a9)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_54">
+    <g clip-path="url(#pc6fb0375a9)">
+     <use xlink:href="#m857697bfef" x="767.208293" y="1190.805421" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_55">
+    <defs>
+     <path id="me3b6bb68ad" d="M -4.472136 4.472136 
+L 4.472136 4.472136 
+L 4.472136 -4.472136 
+L -4.472136 -4.472136 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#pc6fb0375a9)">
+     <use xlink:href="#me3b6bb68ad" x="633.342405" y="1088.109015" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_56">
+    <defs>
+     <path id="m0d831177c6" d="M 0 5.244044 
+C 1.390737 5.244044 2.7247 4.691499 3.708099 3.708099 
+C 4.691499 2.7247 5.244044 1.390737 5.244044 0 
+C 5.244044 -1.390737 4.691499 -2.7247 3.708099 -3.708099 
+C 2.7247 -4.691499 1.390737 -5.244044 0 -5.244044 
+C -1.390737 -5.244044 -2.7247 -4.691499 -3.708099 -3.708099 
+C -4.691499 -2.7247 -5.244044 -1.390737 -5.244044 0 
+C -5.244044 1.390737 -4.691499 2.7247 -3.708099 3.708099 
+C -2.7247 4.691499 -1.390737 5.244044 0 5.244044 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#pc6fb0375a9)">
+     <use xlink:href="#m0d831177c6" x="699.905041" y="1140.304812" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_58">
+    <g id="patch_55">
+     <path d="M 743.053949 1206.920897 
+L 791.362637 1206.920897 
+Q 791.770637 1206.920897 791.770637 1206.512897 
+L 791.770637 1199.712366 
+Q 791.770637 1199.304366 791.362637 1199.304366 
+L 743.053949 1199.304366 
+Q 742.645949 1199.304366 742.645949 1199.712366 
+L 742.645949 1206.512897 
+Q 742.645949 1206.920897 743.053949 1206.920897 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="767.208293" y="1204.879304" transform="rotate(-0 767.208293 1204.879304)">PMTL Institute</text>
+   </g>
+   <g id="text_59">
+    <g id="patch_56">
+     <path d="M 599.704717 1079.610071 
+L 666.980092 1079.610071 
+Q 667.388092 1079.610071 667.388092 1079.202071 
+L 667.388092 1062.878352 
+Q 667.388092 1062.470352 666.980092 1062.470352 
+L 599.704717 1062.470352 
+Q 599.296717 1062.470352 599.296717 1062.878352 
+L 599.296717 1079.202071 
+Q 599.296717 1079.610071 599.704717 1079.610071 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(599.704717 1068.725953)">University of Puerto</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(607.492842 1076.887813)">Rico-Mayaguez</text>
+   </g>
+   <g id="text_60">
+    <g id="patch_57">
+     <path d="M 658.518541 1174.105334 
+L 741.291541 1174.105334 
+Q 741.699541 1174.105334 741.699541 1173.697334 
+L 741.699541 1149.211756 
+Q 741.699541 1148.803756 741.291541 1148.803756 
+L 658.518541 1148.803756 
+Q 658.110541 1148.803756 658.110541 1149.211756 
+L 658.110541 1173.697334 
+Q 658.110541 1174.105334 658.518541 1174.105334 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(668.310541 1155.059358)">EcoExploratorio:</text>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(658.518541 1163.221217)">Museo de Ciencias de</text>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(677.730135 1171.383077)">Puerto Rico</text>
+   </g>
+  </g>
+  <g id="axes_8">
+   <g id="line2d_50">
+    <path d="M 929.525195 1143.73427 
+L 927.806898 1207.653938 
+" clip-path="url(#p6c8e860903)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_51">
+    <path d="M 929.525195 1143.73427 
+L 927.843898 1079.810492 
+" clip-path="url(#p6c8e860903)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_57">
+    <defs>
+     <path id="mcd8e059363" d="M 0 5.244044 
+C 1.390737 5.244044 2.7247 4.691499 3.708099 3.708099 
+C 4.691499 2.7247 5.244044 1.390737 5.244044 0 
+C 5.244044 -1.390737 4.691499 -2.7247 3.708099 -3.708099 
+C 2.7247 -4.691499 1.390737 -5.244044 0 -5.244044 
+C -1.390737 -5.244044 -2.7247 -4.691499 -3.708099 -3.708099 
+C -4.691499 -2.7247 -5.244044 -1.390737 -5.244044 0 
+C -5.244044 1.390737 -4.691499 2.7247 -3.708099 3.708099 
+C -2.7247 4.691499 -1.390737 5.244044 0 5.244044 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p6c8e860903)">
+     <use xlink:href="#mcd8e059363" x="929.525195" y="1143.73427" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_58">
+    <g clip-path="url(#p6c8e860903)">
+     <use xlink:href="#m3c67393d7b" x="927.843898" y="1079.810492" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_59">
+    <g clip-path="url(#p6c8e860903)">
+     <use xlink:href="#m3c67393d7b" x="927.806898" y="1207.653938" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_61">
+    <g id="patch_58">
+     <path d="M 895.24682 1166.85823 
+L 963.80357 1166.85823 
+Q 964.21157 1166.85823 964.21157 1166.45023 
+L 964.21157 1150.126511 
+Q 964.21157 1149.718511 963.80357 1149.718511 
+L 895.24682 1149.718511 
+Q 894.83882 1149.718511 894.83882 1150.126511 
+L 894.83882 1166.45023 
+Q 894.83882 1166.85823 895.24682 1166.85823 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(895.24682 1155.974113)">Museum of Indian</text>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(897.943445 1164.135972)">Arts and Culture</text>
+   </g>
+   <g id="text_62">
+    <g id="patch_59">
+     <path d="M 901.932711 1073.826251 
+L 953.755086 1073.826251 
+Q 954.163086 1073.826251 954.163086 1073.418251 
+L 954.163086 1057.094533 
+Q 954.163086 1056.686533 953.755086 1056.686533 
+L 901.932711 1056.686533 
+Q 901.524711 1056.686533 901.524711 1057.094533 
+L 901.524711 1073.418251 
+Q 901.524711 1073.826251 901.932711 1073.826251 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(904.843429 1062.942134)">Indian Pueblo</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(901.932711 1071.103994)">Cultural Center</text>
+   </g>
+   <g id="text_63">
+    <g id="patch_60">
+     <path d="M 897.356711 1230.777897 
+L 958.257086 1230.777897 
+Q 958.665086 1230.777897 958.665086 1230.369897 
+L 958.665086 1214.046179 
+Q 958.665086 1213.638179 958.257086 1213.638179 
+L 897.356711 1213.638179 
+Q 896.948711 1213.638179 896.948711 1214.046179 
+L 896.948711 1230.369897 
+Q 896.948711 1230.777897 897.356711 1230.777897 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(897.356711 1219.89378)">New Mexico State</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(915.918054 1228.05564)">Library</text>
+   </g>
+  </g>
+  <g id="axes_9">
+   <g id="line2d_52">
+    <path d="M 244.353102 1373.853295 
+L 242.634805 1437.772962 
+" clip-path="url(#p9674a82fe3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_53">
+    <path d="M 244.353102 1373.853295 
+L 242.671805 1309.929517 
+" clip-path="url(#p9674a82fe3)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_60">
+    <defs>
+     <path id="m189eab0898" d="M 0 5.244044 
+C 1.390737 5.244044 2.7247 4.691499 3.708099 3.708099 
+C 4.691499 2.7247 5.244044 1.390737 5.244044 0 
+C 5.244044 -1.390737 4.691499 -2.7247 3.708099 -3.708099 
+C 2.7247 -4.691499 1.390737 -5.244044 0 -5.244044 
+C -1.390737 -5.244044 -2.7247 -4.691499 -3.708099 -3.708099 
+C -4.691499 -2.7247 -5.244044 -1.390737 -5.244044 0 
+C -5.244044 1.390737 -4.691499 2.7247 -3.708099 3.708099 
+C -2.7247 4.691499 -1.390737 5.244044 0 5.244044 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p9674a82fe3)">
+     <use xlink:href="#m189eab0898" x="244.353102" y="1373.853295" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_61">
+    <g clip-path="url(#p9674a82fe3)">
+     <use xlink:href="#me3b6bb68ad" x="242.671805" y="1309.929517" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_62">
+    <g clip-path="url(#p9674a82fe3)">
+     <use xlink:href="#me3b6bb68ad" x="242.634805" y="1437.772962" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_64">
+    <g id="patch_61">
+     <path d="M 216.095914 1396.976723 
+L 272.610289 1396.976723 
+Q 273.018289 1396.976723 273.018289 1396.568723 
+L 273.018289 1380.245536 
+Q 273.018289 1379.837536 272.610289 1379.837536 
+L 216.095914 1379.837536 
+Q 215.687914 1379.837536 215.687914 1380.245536 
+L 215.687914 1396.568723 
+Q 215.687914 1396.976723 216.095914 1396.976723 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(216.095914 1386.092606)">Montana State</text>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(224.776539 1394.254465)">University</text>
+   </g>
+   <g id="text_65">
+    <g id="patch_62">
+     <path d="M 224.643836 1303.945276 
+L 260.699774 1303.945276 
+Q 261.107774 1303.945276 261.107774 1303.537276 
+L 261.107774 1287.214088 
+Q 261.107774 1286.806088 260.699774 1286.806088 
+L 224.643836 1286.806088 
+Q 224.235836 1286.806088 224.235836 1287.214088 
+L 224.235836 1303.537276 
+Q 224.235836 1303.945276 224.643836 1303.945276 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(224.643836 1293.061159)">Iowa State</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(225.52093 1301.223018)">University</text>
+   </g>
+   <g id="text_66">
+    <g id="patch_63">
+     <path d="M 217.166149 1460.896922 
+L 268.103461 1460.896922 
+Q 268.511461 1460.896922 268.511461 1460.488922 
+L 268.511461 1444.165203 
+Q 268.511461 1443.757203 268.103461 1443.757203 
+L 217.166149 1443.757203 
+Q 216.758149 1443.757203 216.758149 1444.165203 
+L 216.758149 1460.488922 
+Q 216.758149 1460.896922 217.166149 1460.896922 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(217.166149 1450.012805)">James Madison</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(225.48393 1458.174664)">University</text>
+   </g>
+  </g>
+  <g id="axes_10">
+   <g id="line2d_54">
+    <path d="M 472.7438 1373.853295 
+L 471.062503 1309.929517 
+" clip-path="url(#p7c714285cd)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_55">
+    <path d="M 472.7438 1373.853295 
+L 471.025503 1437.772962 
+" clip-path="url(#p7c714285cd)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_63">
+    <g clip-path="url(#p7c714285cd)">
+     <use xlink:href="#m189eab0898" x="472.7438" y="1373.853295" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_64">
+    <g clip-path="url(#p7c714285cd)">
+     <use xlink:href="#m3c67393d7b" x="471.062503" y="1309.929517" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_65">
+    <g clip-path="url(#p7c714285cd)">
+     <use xlink:href="#m3c67393d7b" x="471.025503" y="1437.772962" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_67">
+    <g id="patch_64">
+     <path d="M 438.175362 1405.139114 
+L 507.312237 1405.139114 
+Q 507.720237 1405.139114 507.720237 1404.731114 
+L 507.720237 1380.245536 
+Q 507.720237 1379.837536 507.312237 1379.837536 
+L 438.175362 1379.837536 
+Q 437.767362 1379.837536 437.767362 1380.245536 
+L 437.767362 1404.731114 
+Q 437.767362 1405.139114 438.175362 1405.139114 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(448.168706 1386.093137)">University of</text>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(438.175362 1394.254996)">Maryland, College</text>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(464.110987 1402.416856)">Park</text>
+   </g>
+   <g id="text_68">
+    <g id="patch_65">
+     <path d="M 445.213471 1303.945276 
+L 496.911534 1303.945276 
+Q 497.319534 1303.945276 497.319534 1303.537276 
+L 497.319534 1287.213557 
+Q 497.319534 1286.805557 496.911534 1286.805557 
+L 445.213471 1286.805557 
+Q 444.805471 1286.805557 444.805471 1287.213557 
+L 444.805471 1303.537276 
+Q 444.805471 1303.945276 445.213471 1303.945276 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(445.213471 1293.061159)">Maryland State</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(456.569471 1301.223018)">Archives</text>
+   </g>
+   <g id="text_69">
+    <g id="patch_66">
+     <path d="M 440.378221 1469.058781 
+L 501.672784 1469.058781 
+Q 502.080784 1469.058781 502.080784 1468.650781 
+L 502.080784 1444.165203 
+Q 502.080784 1443.757203 501.672784 1443.757203 
+L 440.378221 1443.757203 
+Q 439.970221 1443.757203 439.970221 1444.165203 
+L 439.970221 1468.650781 
+Q 439.970221 1469.058781 440.378221 1469.058781 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(444.051284 1450.012805)">Kennard African</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(440.378221 1458.174664)">American Cultural</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(443.843034 1466.336523)">Heritage Center</text>
+   </g>
+  </g>
+  <g id="axes_11">
+   <g id="line2d_56">
+    <path d="M 650.840133 1352.117854 
+L 749.710565 1352.117854 
+" clip-path="url(#pf2ec017ef4)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_66">
+    <defs>
+     <path id="maff9f6392b" d="M 0 4.472136 
+C 1.186024 4.472136 2.323632 4.000923 3.162278 3.162278 
+C 4.000923 2.323632 4.472136 1.186024 4.472136 0 
+C 4.472136 -1.186024 4.000923 -2.323632 3.162278 -3.162278 
+C 2.323632 -4.000923 1.186024 -4.472136 0 -4.472136 
+C -1.186024 -4.472136 -2.323632 -4.000923 -3.162278 -3.162278 
+C -4.000923 -2.323632 -4.472136 -1.186024 -4.472136 0 
+C -4.472136 1.186024 -4.000923 2.323632 -3.162278 3.162278 
+C -2.323632 4.000923 -1.186024 4.472136 0 4.472136 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#pf2ec017ef4)">
+     <use xlink:href="#maff9f6392b" x="650.840133" y="1352.117854" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_67">
+    <g clip-path="url(#pf2ec017ef4)">
+     <use xlink:href="#m3c67393d7b" x="749.710565" y="1352.117854" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_70">
+    <g id="patch_67">
+     <path d="M 626.265039 1388.026158 
+L 675.415227 1388.026158 
+Q 675.823227 1388.026158 675.823227 1387.618158 
+L 675.823227 1371.294439 
+Q 675.823227 1370.886439 675.415227 1370.886439 
+L 626.265039 1370.886439 
+Q 625.857039 1370.886439 625.857039 1371.294439 
+L 625.857039 1387.618158 
+Q 625.857039 1388.026158 626.265039 1388.026158 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(626.265039 1377.142041)">University of</text>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(634.18332 1385.3039)">Alabama</text>
+   </g>
+   <g id="text_71">
+    <g id="patch_68">
+     <path d="M 712.241502 1388.026158 
+L 787.179627 1388.026158 
+Q 787.587627 1388.026158 787.587627 1387.618158 
+L 787.587627 1371.294439 
+Q 787.587627 1370.886439 787.179627 1370.886439 
+L 712.241502 1370.886439 
+Q 711.833502 1370.886439 711.833502 1371.294439 
+L 711.833502 1387.618158 
+Q 711.833502 1388.026158 712.241502 1388.026158 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(718.652627 1377.142041)">Alabama Veterans</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(712.241502 1385.3039)">Museum and Archives</text>
+   </g>
+  </g>
+  <g id="axes_12">
+   <g id="line2d_57">
+    <path d="M 879.230831 1352.117854 
+L 978.101262 1352.117854 
+" clip-path="url(#p88abb569fd)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_68">
+    <defs>
+     <path id="m99d48f1dd0" d="M 0 4.472136 
+C 1.186024 4.472136 2.323632 4.000923 3.162278 3.162278 
+C 4.000923 2.323632 4.472136 1.186024 4.472136 0 
+C 4.472136 -1.186024 4.000923 -2.323632 3.162278 -3.162278 
+C 2.323632 -4.000923 1.186024 -4.472136 0 -4.472136 
+C -1.186024 -4.472136 -2.323632 -4.000923 -3.162278 -3.162278 
+C -4.000923 -2.323632 -4.472136 -1.186024 -4.472136 0 
+C -4.472136 1.186024 -4.000923 2.323632 -3.162278 3.162278 
+C -2.323632 4.000923 -1.186024 4.472136 0 4.472136 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p88abb569fd)">
+     <use xlink:href="#m99d48f1dd0" x="879.230831" y="1352.117854" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_69">
+    <g clip-path="url(#p88abb569fd)">
+     <use xlink:href="#m857697bfef" x="978.101262" y="1352.117854" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_72">
+    <g id="patch_69">
+     <path d="M 843.477706 1388.026158 
+L 914.983956 1388.026158 
+Q 915.391956 1388.026158 915.391956 1387.618158 
+L 915.391956 1371.294439 
+Q 915.391956 1370.886439 914.983956 1370.886439 
+L 843.477706 1370.886439 
+Q 843.069706 1370.886439 843.069706 1371.294439 
+L 843.069706 1387.618158 
+Q 843.069706 1388.026158 843.477706 1388.026158 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(852.195518 1377.142041)">Association of</text>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(843.477706 1385.3039)">Research Libraries</text>
+   </g>
+   <g id="text_73">
+    <g id="patch_70">
+     <path d="M 957.405887 1396.188017 
+L 998.796637 1396.188017 
+Q 999.204637 1396.188017 999.204637 1395.780017 
+L 999.204637 1371.294439 
+Q 999.204637 1370.886439 998.796637 1370.886439 
+L 957.405887 1370.886439 
+Q 956.997887 1370.886439 956.997887 1371.294439 
+L 956.997887 1395.780017 
+Q 956.997887 1396.188017 957.405887 1396.188017 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(957.405887 1377.142041)">Coalition for</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(959.775794 1385.3039)">Networked</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(958.420044 1393.465759)">Information</text>
+   </g>
+  </g>
+  <g id="axes_13">
+   <g id="line2d_58">
+    <path d="M 292.929169 1582.236878 
+L 194.058738 1582.236878 
+" clip-path="url(#pe8108b9931)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_70">
+    <g clip-path="url(#pe8108b9931)">
+     <use xlink:href="#me3b6bb68ad" x="292.929169" y="1582.236878" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_71">
+    <g clip-path="url(#pe8108b9931)">
+     <use xlink:href="#m99d48f1dd0" x="194.058738" y="1582.236878" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_74">
+    <g id="patch_71">
+     <path d="M 259.762701 1608.621995 
+L 326.095638 1608.621995 
+Q 326.503638 1608.621995 326.503638 1608.213995 
+L 326.503638 1601.413463 
+Q 326.503638 1601.005463 326.095638 1601.005463 
+L 259.762701 1601.005463 
+Q 259.354701 1601.005463 259.354701 1601.413463 
+L 259.354701 1608.213995 
+Q 259.354701 1608.621995 259.762701 1608.621995 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="292.929169" y="1606.580401" transform="rotate(-0 292.929169 1606.580401)">Brandeis University</text>
+   </g>
+   <g id="text_75">
+    <g id="patch_72">
+     <path d="M 158.403894 1618.145182 
+L 229.713581 1618.145182 
+Q 230.121581 1618.145182 230.121581 1617.737182 
+L 230.121581 1601.413463 
+Q 230.121581 1601.005463 229.713581 1601.005463 
+L 158.403894 1601.005463 
+Q 157.995894 1601.005463 157.995894 1601.413463 
+L 157.995894 1617.737182 
+Q 157.995894 1618.145182 158.403894 1618.145182 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(158.403894 1607.261065)">WGBH Educational</text>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(172.421988 1615.422924)">Foundation</text>
+   </g>
+  </g>
+  <g id="axes_14">
+   <g id="line2d_59">
+    <path d="M 521.319867 1582.236878 
+L 422.449435 1582.236878 
+" clip-path="url(#p9151ddf6b5)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_72">
+    <g clip-path="url(#p9151ddf6b5)">
+     <use xlink:href="#m857697bfef" x="521.319867" y="1582.236878" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_73">
+    <defs>
+     <path id="mc30bc80b18" d="M 0 4.472136 
+C 1.186024 4.472136 2.323632 4.000923 3.162278 3.162278 
+C 4.000923 2.323632 4.472136 1.186024 4.472136 0 
+C 4.472136 -1.186024 4.000923 -2.323632 3.162278 -3.162278 
+C 2.323632 -4.000923 1.186024 -4.472136 0 -4.472136 
+C -1.186024 -4.472136 -2.323632 -4.000923 -3.162278 -3.162278 
+C -4.000923 -2.323632 -4.472136 -1.186024 -4.472136 0 
+C -4.472136 1.186024 -4.000923 2.323632 -3.162278 3.162278 
+C -2.323632 4.000923 -1.186024 4.472136 0 4.472136 
+z
+" style="stroke: #ffffff; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p9151ddf6b5)">
+     <use xlink:href="#mc30bc80b18" x="422.449435" y="1582.236878" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_76">
+    <g id="patch_73">
+     <path d="M 509.240305 1608.621995 
+L 533.39943 1608.621995 
+Q 533.80743 1608.621995 533.80743 1608.213995 
+L 533.80743 1601.413463 
+Q 533.80743 1601.005463 533.39943 1601.005463 
+L 509.240305 1601.005463 
+Q 508.832305 1601.005463 508.832305 1601.413463 
+L 508.832305 1608.213995 
+Q 508.832305 1608.621995 509.240305 1608.621995 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="521.319867" y="1606.580401" transform="rotate(-0 521.319867 1606.580401)">Cortico</text>
+   </g>
+   <g id="text_77">
+    <g id="patch_74">
+     <path d="M 393.473466 1618.145182 
+L 451.425404 1618.145182 
+Q 451.833404 1618.145182 451.833404 1617.737182 
+L 451.833404 1601.413463 
+Q 451.833404 1601.005463 451.425404 1601.005463 
+L 393.473466 1601.005463 
+Q 393.065466 1601.005463 393.065466 1601.413463 
+L 393.065466 1617.737182 
+Q 393.065466 1618.145182 393.473466 1618.145182 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(393.473466 1607.261065)">Pottsboro Area</text>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(395.943248 1615.422924)">Public Library</text>
+   </g>
+  </g>
+  <g id="axes_15">
+   <g id="line2d_60">
+    <path d="M 749.710565 1582.236878 
+L 650.840133 1582.236878 
+" clip-path="url(#pb619e71812)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_74">
+    <g clip-path="url(#pb619e71812)">
+     <use xlink:href="#m857697bfef" x="749.710565" y="1582.236878" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_75">
+    <g clip-path="url(#pb619e71812)">
+     <use xlink:href="#maff9f6392b" x="650.840133" y="1582.236878" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_78">
+    <g id="patch_75">
+     <path d="M 719.30394 1618.145182 
+L 780.11719 1618.145182 
+Q 780.52519 1618.145182 780.52519 1617.737182 
+L 780.52519 1601.413463 
+Q 780.52519 1601.005463 780.11719 1601.005463 
+L 719.30394 1601.005463 
+Q 718.89594 1601.005463 718.89594 1601.413463 
+L 718.89594 1617.737182 
+Q 718.89594 1618.145182 719.30394 1618.145182 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(726.767471 1607.261065)">Scientist.com</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(719.30394 1615.422924)">Software Services</text>
+   </g>
+   <g id="text_79">
+    <g id="patch_76">
+     <path d="M 618.043945 1618.144651 
+L 683.63632 1618.144651 
+Q 684.04432 1618.144651 684.04432 1617.736651 
+L 684.04432 1601.413463 
+Q 684.04432 1601.005463 683.63632 1601.005463 
+L 618.043945 1601.005463 
+Q 617.635945 1601.005463 617.635945 1601.413463 
+L 617.635945 1617.736651 
+Q 617.635945 1618.144651 618.043945 1618.144651 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(623.349539 1607.260534)">George Mason</text>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(618.043945 1615.422393)">University (VIVA)</text>
+   </g>
+  </g>
+  <g id="axes_16">
+   <g id="line2d_61">
+    <path d="M 978.101262 1582.236878 
+L 879.230831 1582.236878 
+" clip-path="url(#p019fe3d268)" style="fill: none; stroke: #c2c2c2; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_76">
+    <g clip-path="url(#p019fe3d268)">
+     <use xlink:href="#m857697bfef" x="978.101262" y="1582.236878" style="fill: #00b894; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="PathCollection_77">
+    <g clip-path="url(#p019fe3d268)">
+     <use xlink:href="#maff9f6392b" x="879.230831" y="1582.236878" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_80">
+    <g id="patch_77">
+     <path d="M 952.053544 1618.145182 
+L 1004.148981 1618.145182 
+Q 1004.556981 1618.145182 1004.556981 1617.737182 
+L 1004.556981 1601.413463 
+Q 1004.556981 1601.005463 1004.148981 1601.005463 
+L 952.053544 1601.005463 
+Q 951.645544 1601.005463 951.645544 1601.413463 
+L 951.645544 1617.737182 
+Q 951.645544 1618.145182 952.053544 1618.145182 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(952.053544 1607.261065)">Urban Libraries</text>
+    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(965.578637 1615.422924)">Council</text>
+   </g>
+   <g id="text_81">
+    <g id="patch_78">
+     <path d="M 853.341424 1618.145182 
+L 905.120237 1618.145182 
+Q 905.528237 1618.145182 905.528237 1617.737182 
+L 905.528237 1601.413463 
+Q 905.528237 1601.005463 905.120237 1601.005463 
+L 853.341424 1601.005463 
+Q 852.933424 1601.005463 852.933424 1601.413463 
+L 852.933424 1617.737182 
+Q 852.933424 1618.145182 853.341424 1618.145182 
+z
+" style="fill: #ffffff; opacity: 0.8"/>
+    </g>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(854.551081 1607.261065)">University at</text>
+    <text style="font-weight: 700; font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(853.341424 1615.422924)">Albany, SUNY</text>
+   </g>
+  </g>
+  <g id="text_82">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="7.2" y="15.558281" transform="rotate(-0 7.2 15.558281)">Collaboration network: lead institutions and the outside partners named in their abstracts (32 of 79 grants)</text>
+  </g>
+  <g id="text_83">
+   <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="7.2" y="1856.438906" transform="rotate(-0 7.2 1856.438906)">Each panel is one connected group. Not shown: 26 lead institutions whose abstracts name no outside partner. Larger marker = more ties. Partners were hand-coded from abstract text (data/partners_coded.csv); units of the lead's own organization are not counted.</text>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_62">
+    <defs>
+     <path id="mea44578f76" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #257de0"/>
+    </defs>
+    <g>
+     <use xlink:href="#mea44578f76" x="652.51875" y="55.11875" style="fill: #257de0; stroke: #257de0"/>
+    </g>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="666.91875" y="57.91875" transform="rotate(-0 666.91875 57.91875)">University or college</text>
+   </g>
+   <g id="line2d_63">
+    <defs>
+     <path id="md3b2d9b9e2" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #f47230"/>
+    </defs>
+    <g>
+     <use xlink:href="#md3b2d9b9e2" x="652.51875" y="67.119375" style="fill: #f47230; stroke: #f47230"/>
+    </g>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="666.91875" y="69.919375" transform="rotate(-0 666.91875 69.919375)">Library, archive or museum</text>
+   </g>
+   <g id="line2d_64">
+    <defs>
+     <path id="m969d132771" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #00b894"/>
+    </defs>
+    <g>
+     <use xlink:href="#m969d132771" x="801.425" y="55.11875" style="fill: #00b894; stroke: #00b894"/>
+    </g>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="815.825" y="57.91875" transform="rotate(-0 815.825 57.91875)">Other organization</text>
+   </g>
+   <g id="line2d_65">
+    <defs>
+     <path id="m022d0a0e48" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #666666"/>
+    </defs>
+    <g>
+     <use xlink:href="#m022d0a0e48" x="801.425" y="67.119375" style="fill: #666666; stroke: #666666"/>
+    </g>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="815.825" y="69.919375" transform="rotate(-0 815.825 69.919375)">Circle (bold name): led an AI grant</text>
+   </g>
+   <g id="line2d_66">
+    <defs>
+     <path id="m236ea895c5" d="M -4 4 
+L 4 4 
+L 4 -4 
+L -4 -4 
+z
+" style="stroke: #666666; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#m236ea895c5" x="977.95" y="55.11875" style="fill: #666666; stroke: #666666; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="992.35" y="57.91875" transform="rotate(-0 992.35 57.91875)">Square: named partner only</text>
+   </g>
+   <g id="line2d_67">
+    <path d="M 969.95 67.119375 
+L 977.95 67.119375 
+L 985.95 67.119375 
+" style="fill: none; stroke: #c2c2c2; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="992.35" y="69.919375" transform="rotate(-0 992.35 69.919375)">Thicker line = more shared grants</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p717480f8f3">
+   <rect x="139.68" y="138.24" width="436.018605" height="421.884878"/>
+  </clipPath>
+  <clipPath id="p9a5a59c534">
+   <rect x="596.461395" y="138.24" width="436.018605" height="421.884878"/>
+  </clipPath>
+  <clipPath id="paf8eea4f68">
+   <rect x="139.68" y="598.478049" width="436.018605" height="421.884878"/>
+  </clipPath>
+  <clipPath id="p98549bb418">
+   <rect x="596.461395" y="598.478049" width="436.018605" height="421.884878"/>
+  </clipPath>
+  <clipPath id="pdc0fdb54e8">
+   <rect x="139.68" y="1058.716098" width="207.627907" height="191.765854"/>
+  </clipPath>
+  <clipPath id="p8cebf10b3f">
+   <rect x="368.070698" y="1058.716098" width="207.627907" height="191.765854"/>
+  </clipPath>
+  <clipPath id="pc6fb0375a9">
+   <rect x="596.461395" y="1058.716098" width="207.627907" height="191.765854"/>
+  </clipPath>
+  <clipPath id="p6c8e860903">
+   <rect x="824.852093" y="1058.716098" width="207.627907" height="191.765854"/>
+  </clipPath>
+  <clipPath id="p9674a82fe3">
+   <rect x="139.68" y="1288.835122" width="207.627907" height="191.765854"/>
+  </clipPath>
+  <clipPath id="p7c714285cd">
+   <rect x="368.070698" y="1288.835122" width="207.627907" height="191.765854"/>
+  </clipPath>
+  <clipPath id="pf2ec017ef4">
+   <rect x="596.461395" y="1288.835122" width="207.627907" height="191.765854"/>
+  </clipPath>
+  <clipPath id="p88abb569fd">
+   <rect x="824.852093" y="1288.835122" width="207.627907" height="191.765854"/>
+  </clipPath>
+  <clipPath id="pe8108b9931">
+   <rect x="139.68" y="1518.954146" width="207.627907" height="191.765854"/>
+  </clipPath>
+  <clipPath id="p9151ddf6b5">
+   <rect x="368.070698" y="1518.954146" width="207.627907" height="191.765854"/>
+  </clipPath>
+  <clipPath id="pb619e71812">
+   <rect x="596.461395" y="1518.954146" width="207.627907" height="191.765854"/>
+  </clipPath>
+  <clipPath id="p019fe3d268">
+   <rect x="824.852093" y="1518.954146" width="207.627907" height="191.765854"/>
+  </clipPath>
+ </defs>
+</svg>

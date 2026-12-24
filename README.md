@@ -42,6 +42,14 @@ All numbers come from `scripts/topic_model.py` and are saved in `results/`.
 
 ![Topic map](figures/05_topic_map.png)
 
+## Network graphs and more charts
+
+The [`visualizations/`](visualizations/) folder adds ten figures with captions: grants and funds by theme, year, period, program and state, plus five network graphs (theme-term, grant-theme, grant similarity, term co-occurrence and the collaboration network of lead institutions and named partners). It also holds the script that rebuilds them and the network metrics. Theme names in those figures are set in `visualizations/theme_labels.json`.
+
+| | |
+|---|---|
+| ![Grant-theme network](visualizations/figures/07_network_grant_theme_bipartite.png) | ![Grant similarity network](visualizations/figures/08_network_grant_similarity.png) |
+
 ## Data
 
 | | |
@@ -79,6 +87,7 @@ The build environment could not reach imls.gov directly, so the pages were read 
 pip install -r requirements.txt
 python scripts/harvest_imls.py   # optional: re-collect data/grants_raw.jsonl from imls.gov
 python scripts/topic_model.py    # screening, topic model, stability, tables, charts
+python visualizations/scripts/make_figures.py   # extra charts and network graphs
 jupyter notebook notebooks/walkthrough.ipynb
 ```
 
@@ -90,6 +99,7 @@ scripts/     harvest_imls.py (collection), topic_model.py (analysis)
 results/     summary.json, k_selection.csv, topics.csv, grant_topic_assignments.csv, ai_vocabulary_by_period.csv
 figures/     charts used in this README
 notebooks/   walkthrough.ipynb (runs the analysis and shows every table and chart)
+visualizations/  extra charts and network graphs: figures/, tables/, scripts/make_figures.py, partner coding
 ```
 
 ## Inspiration and credit

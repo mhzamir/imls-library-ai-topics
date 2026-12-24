@@ -1,0 +1,104 @@
+organization,type,grants_led,ties,betweenness
+American University,University or college,1,5,0.0161
+Michigan State University,University or college,2,5,0.0133
+University of Illinois Urbana-Champaign,University or college,3,4,0.0242
+Stanford University,University or college,1,4,0.0126
+Syracuse University,University or college,2,4,0.0032
+COBIMET (Puerto Rico),"Library, archive or museum",1,4,0.0021
+Indiana University,University or college,4,3,0.0144
+Haan Museum of Indiana Art,"Library, archive or museum",1,3,0.0137
+Old Dominion University,University or college,0,3,0.0091
+University of Texas at Austin,University or college,1,3,0.0088
+University of North Texas,University or college,7,3,0.0053
+Virginia Tech,University or college,6,3,0.0053
+New Jersey State Library,"Library, archive or museum",1,3,0.0011
+"University of Tennessee, Knoxville",University or college,1,2,0.0116
+Purdue University,University or college,3,2,0.0095
+Ohio State University,University or college,0,2,0.007
+Northern Illinois University,University or college,1,2,0.0063
+Columbus Metropolitan Library,"Library, archive or museum",1,2,0.0039
+College of William and Mary,University or college,1,2,0.0028
+University of Virginia,University or college,1,2,0.0014
+EcoExploratorio: Museo de Ciencias de Puerto Rico,Other organization,1,2,0.0004
+"University of Maryland, College Park",University or college,3,2,0.0004
+Montana State University,University or college,1,2,0.0004
+Museum of Indian Arts and Culture,"Library, archive or museum",1,2,0.0004
+University of Alabama,University or college,1,1,0.0
+Pottsboro Area Public Library,"Library, archive or museum",1,1,0.0
+George Mason University (VIVA),University or college,1,1,0.0
+Association of Research Libraries,Other organization,1,1,0.0
+Northwestern University,University or college,1,1,0.0
+"University at Albany, SUNY",University or college,1,1,0.0
+NC State University,University or college,1,1,0.0
+WGBH Educational Foundation,Other organization,1,1,0.0
+PMTL Institute,Other organization,0,1,0.0
+University of Puerto Rico-Mayaguez,University or college,0,1,0.0
+Ivy Tech Community College,University or college,0,1,0.0
+Alabama Veterans Museum and Archives,"Library, archive or museum",0,1,0.0
+Montana State Library,"Library, archive or museum",0,1,0.0
+Hawaii State Public Library System,"Library, archive or museum",0,1,0.0
+InnovateUS (The GovLab),Other organization,0,1,0.0
+Binghamton University,University or college,0,1,0.0
+Internet Archive,"Library, archive or museum",0,1,0.0
+Texas Woman's University,University or college,0,1,0.0
+Libraries Without Borders,Other organization,0,1,0.0
+Puerto Rico Library Association,Other organization,0,1,0.0
+Puerto Rico Conservation and Restoration Center (CENCOR),Other organization,0,1,0.0
+Puerto Rico Department of Education,Other organization,0,1,0.0
+University of North Carolina at Chapel Hill,University or college,0,1,0.0
+University of South Carolina,University or college,0,1,0.0
+North Carolina Central University,University or college,0,1,0.0
+Aspyr Workforce Innovation,Other organization,0,1,0.0
+Colorado State University,University or college,0,1,0.0
+University of Denver,University or college,0,1,0.0
+Cortico,Other organization,0,1,0.0
+"University of California, Riverside",University or college,0,1,0.0
+Scientist.com Software Services,Other organization,0,1,0.0
+Institute for the Study of Knowledge Management in Education,Other organization,0,1,0.0
+Maryland State Archives,"Library, archive or museum",0,1,0.0
+Kennard African American Cultural Heritage Center,"Library, archive or museum",0,1,0.0
+Coalition for Networked Information,Other organization,0,1,0.0
+Urban Libraries Council,Other organization,0,1,0.0
+James Madison University,University or college,0,1,0.0
+Iowa State University,University or college,0,1,0.0
+University of Illinois Chicago,University or college,0,1,0.0
+Austin Public Library,"Library, archive or museum",0,1,0.0
+Navarro High School Library,"Library, archive or museum",0,1,0.0
+Public Library Association,Other organization,0,1,0.0
+Young Adult Library Services Association,Other organization,0,1,0.0
+Capital Area District Library,"Library, archive or museum",0,1,0.0
+San Diego Central Library,"Library, archive or museum",0,1,0.0
+Carroll County Public Library,"Library, archive or museum",0,1,0.0
+New Mexico State Library,"Library, archive or museum",0,1,0.0
+Indian Pueblo Cultural Center,"Library, archive or museum",0,1,0.0
+Harvard University,University or college,0,1,0.0
+"University of California, Irvine",University or college,0,1,0.0
+Metropolitan New York Library Council,Other organization,0,1,0.0
+University Corporation for Atmospheric Research,Other organization,0,1,0.0
+Brandeis University,University or college,0,1,0.0
+North Carolina Aquarium at Roanoke Island,"Library, archive or museum",1,0,0.0
+New York Botanical Garden,"Library, archive or museum",1,0,0.0
+Asheville Art Museum,"Library, archive or museum",1,0,0.0
+North Carolina A&T State University,University or college,1,0,0.0
+"Black Archives, History and Research Foundation of South Florida","Library, archive or museum",1,0,0.0
+Madison County Historical Society,"Library, archive or museum",1,0,0.0
+University of Pittsburgh,University or college,1,0,0.0
+"University of Maryland, Baltimore",University or college,1,0,0.0
+Georgia Institute of Technology,University or college,1,0,0.0
+Memphis Public Libraries,"Library, archive or museum",1,0,0.0
+Drexel University,University or college,1,0,0.0
+San Antonio Museum of Science and Technology,"Library, archive or museum",1,0,0.0
+Southwest Center for Educational Excellence,Other organization,1,0,0.0
+Santa Fe Trail Center Museum and Research Library,"Library, archive or museum",1,0,0.0
+Pensacola MESS Hall,"Library, archive or museum",1,0,0.0
+Wyandotte Nation,Other organization,1,0,0.0
+Exploratorium,"Library, archive or museum",1,0,0.0
+Carnegie Mellon University,University or college,2,0,0.0
+University of Michigan,University or college,1,0,0.0
+Ak-Chin Indian Community,Other organization,1,0,0.0
+University of Notre Dame,University or college,1,0,0.0
+Computer History Museum,"Library, archive or museum",1,0,0.0
+Denver Museum of Nature and Science,"Library, archive or museum",1,0,0.0
+University of Nebraska-Lincoln,University or college,1,0,0.0
+University of Florida,University or college,1,0,0.0
+Columbia University,University or college,1,0,0.0

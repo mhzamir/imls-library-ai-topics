@@ -1,0 +1,134 @@
+{
+  "model_reproduces_published_assignments": 1.0,
+  "grants": 79,
+  "theme_term_network": {
+    "top_terms_per_theme": 10,
+    "shared_terms": [
+      "archives",
+      "development",
+      "librarians",
+      "metadata",
+      "staff",
+      "team"
+    ]
+  },
+  "grant_theme_network": {
+    "share_threshold": 0.2,
+    "bridging_grants": 40,
+    "single_theme_grants": 39
+  },
+  "grant_similarity_network": {
+    "nearest_neighbors": 3,
+    "nodes": 79,
+    "edges": 164,
+    "components": 1,
+    "share_of_edges_within_a_theme": 0.616,
+    "modularity_of_nmf_themes": 0.434,
+    "louvain_communities": 8,
+    "modularity_of_louvain": 0.636,
+    "nmi_louvain_vs_themes": 0.461,
+    "ari_louvain_vs_themes": 0.249,
+    "theme_assortativity": 0.495
+  },
+  "term_cooccurrence_network": {
+    "terms": 65,
+    "edges": 525,
+    "edge_rule": "co-occur in >= 3 abstracts and NPMI > 0.1",
+    "density": 0.252,
+    "louvain_communities": 5,
+    "modularity_of_louvain": 0.359,
+    "modularity_of_dominant_theme": 0.258,
+    "top_betweenness": [
+      "enhance",
+      "training",
+      "knowledge",
+      "education",
+      "team",
+      "technologies",
+      "tools",
+      "librarians",
+      "skills",
+      "responsible"
+    ]
+  },
+  "collaboration_network": {
+    "organizations": 103,
+    "lead_organizations": 56,
+    "partner_only_organizations": 47,
+    "ties": 61,
+    "grants_naming_an_outside_partner": 32,
+    "organizations_with_no_named_partner": 26,
+    "connected_groups_with_2plus_orgs": 16,
+    "largest_group_size": 15,
+    "density_linked_part": 0.0208,
+    "top_degree": [
+      [
+        "Michigan State University",
+        5
+      ],
+      [
+        "American University",
+        5
+      ],
+      [
+        "COBIMET (Puerto Rico)",
+        4
+      ],
+      [
+        "Syracuse University",
+        4
+      ],
+      [
+        "University of Illinois Urbana-Champaign",
+        4
+      ],
+      [
+        "Stanford University",
+        4
+      ],
+      [
+        "Haan Museum of Indiana Art",
+        3
+      ],
+      [
+        "University of North Texas",
+        3
+      ]
+    ],
+    "top_betweenness": [
+      [
+        "University of Illinois Urbana-Champaign",
+        0.024
+      ],
+      [
+        "American University",
+        0.016
+      ],
+      [
+        "Indiana University",
+        0.014
+      ],
+      [
+        "Haan Museum of Indiana Art",
+        0.014
+      ],
+      [
+        "Michigan State University",
+        0.013
+      ],
+      [
+        "Stanford University",
+        0.013
+      ],
+      [
+        "University of Tennessee, Knoxville",
+        0.012
+      ],
+      [
+        "Purdue University",
+        0.009
+      ]
+    ],
+    "coding_note": "Partners are organizations named in the abstract, hand-coded; units of the lead's own organization are not counted; unnamed partners are not counted."
+  }
+}

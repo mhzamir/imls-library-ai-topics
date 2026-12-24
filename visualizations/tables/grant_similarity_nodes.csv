@@ -1,0 +1,80 @@
+log_number,institution,fiscal_year,topic,theme,degree,louvain_community,betweenness
+RE-252382-OLS-22,University of Illinois,2022,0,Collections,9,6,0.1916
+LG-252349-OLS-22,"University of North Texas (University of North Texas, University Libraries)",2022,2,Research data,8,1,0.1463
+RE-259543-OLS-26,University of North Texas College of Information,2026,1,AI literacy,8,7,0.133
+RE-259877-OLS-26,"University of North Texas, College of Information",2026,3,Public and civic,6,3,0.1209
+LG-256703-OLS-24,Northwestern University (Northwestern University Libraries),2024,0,Collections,8,2,0.1046
+LG-256565-OLS-24,"University of Maryland, College Park (University of Maryland, School of Information)",2024,0,Collections,6,6,0.1004
+LG-256652-OLS-24,"University of Michigan (University of Michigan, School of Information)",2024,2,Research data,9,4,0.093
+RE-252329-OLS-22,"University of Illinois (University of Illinois, School of Information Sciences)",2022,3,Public and civic,3,6,0.082
+LG-259500-OLS-26,"University of Maryland, School of Information",2026,3,Public and civic,6,2,0.072
+MH-260653-OMS-26,University Galleries at NCAT,2026,0,Collections,7,0,0.0706
+MG-260576-OMS-26,University of Alabama,2026,0,Collections,5,0,0.0663
+LG-259721-OLS-26,University of North Texas College of Information,2026,0,Collections,3,0,0.0577
+LG-71-16-0152-16,University of Nebraska (University of Nebraska-Lincoln Libraries),2016,0,Collections,5,5,0.0575
+LG-36-19-0111-19,Museum of New Mexico Foundation (Museum of Indian Arts and Culture),2019,0,Collections,3,5,0.0558
+LG-256666-OLS-24,"University of North Texas (University of North Texas, College of Information)",2024,2,Research data,5,1,0.0527
+ME-260403-OMS-26,Asheville Art Museum,2026,0,Collections,6,5,0.0523
+LG-259801-OLS-26,University of Pittsburgh,2026,3,Public and civic,6,3,0.0518
+ME-260543-OMS-26,Haan Museum of Indiana Art,2026,0,Collections,4,2,0.0491
+NAE-246610-OLS-20,Ak-Chin Indian Community,2020,3,Public and civic,3,3,0.0484
+RE-250162-OLS-21,"University of Illinois (University of Illinois, School of Information Sciences)",2021,3,Public and civic,4,6,0.0451
+ME-260034-OMS-26,New York Botanical Garden,2026,1,AI literacy,6,7,0.0447
+LG-250059-OLS-21,Michigan State University,2021,1,AI literacy,5,7,0.0434
+LG-256638-OLS-24,Virginia Polytechnic Institute (Virginia Polytechnic Institute and State University Libraries),2024,2,Research data,5,1,0.0373
+RE-260157-OLS-26,"Indiana University, School of Library and Information Science",2026,2,Research data,4,6,0.035
+21MP-260220-OMS-26,EcoExploratorio: Museo de Ciencias de Puerto Rico,2026,4,Workforce skills,5,3,0.0343
+RE-256859-OLS-24,Association of Research Libraries,2024,2,Research data,3,6,0.0338
+RE-260213-OLS-26,Purdue University Libraries and School of Information Studies,2026,0,Collections,5,6,0.0331
+RE-260214-OLS-26,Syracuse University,2026,1,AI literacy,4,7,0.0325
+MA-260411-OMS-26,SAMSAT: San Antonio Museum of Science and Technology,2026,4,Workforce skills,3,7,0.0274
+LG-260194-OLS-26,"Indiana University, Luddy School of Informatics, Computing, and Engineering",2026,1,AI literacy,3,6,0.0261
+NAE-260868-OLS-26,Wyandotte Nation,2026,3,Public and civic,3,3,0.026
+MA-40-18-0509-18,Denver Museum of Nature and Science,2018,2,Research data,6,4,0.0245
+LG-259456-OLS-26,Pottsboro Area Public Library,2026,3,Public and civic,6,3,0.0243
+MA-259933-OMS-26,Madison County Historical Society,2026,0,Collections,4,5,0.0235
+LG-256607-OLS-24,Carnegie Mellon University (Carnegie Mellon University Libraries),2024,2,Research data,3,5,0.0234
+LG-260696-OLS-26,Memphis Public Libraries,2026,4,Workforce skills,3,4,0.023
+MG-245791-OMS-20,Computer History Museum,2020,0,Collections,3,5,0.0222
+LG-260101-OLS-26,Purdue University Libraries and School of Information Studies,2026,2,Research data,4,4,0.0221
+LG-70-15-0242-15,Stanford University (Stanford University Libraries),2015,0,Collections,3,5,0.022
+IGSM-260387-OMS-26,Pensacola MESS Hall,2026,3,Public and civic,4,3,0.0215
+LG-260016-OLS-26,Indiana University,2026,2,Research data,5,4,0.0211
+LG-260354-OLS-26,Michigan State University,2026,1,AI literacy,4,7,0.0211
+MA-256297-OMS-24,Exploratorium,2024,1,AI literacy,3,7,0.021
+RE-246419-OLS-20,The University of Tennessee,2020,4,Workforce skills,4,6,0.0204
+LG-05-07-0093-07,Syracuse University,2007,2,Research data,3,1,0.0187
+RE-260377-OLS-26,"Drexel University, College of Computing and Informatics",2026,0,Collections,4,2,0.0183
+LG-259841-OLS-26,Virginia Tech University Libraries,2026,0,Collections,3,2,0.0183
+RE-260524-OLS-26,Purdue University Libraries and School of Information Studies,2026,1,AI literacy,6,7,0.0183
+RE-260375-OLS-26,"Indiana University, Luddy School of Informatics, Computing, and Engineering",2026,2,Research data,4,4,0.0182
+LG-259770-OLS-26,Virginia Polytechnic Institute and State University Libraries,2026,2,Research data,4,2,0.0171
+LG-260441-OLS-26,College of William and Mary,2026,2,Research data,4,1,0.0171
+LG-72-18-0221-18,University of Notre Dame,2018,2,Research data,3,2,0.0158
+RE-260108-OLS-26,Columbus Metropolitan Library,2026,3,Public and civic,4,3,0.0156
+RE-252381-OLS-22,"University of Texas at Austin (University of Texas at Austin, School of Information)",2022,2,Research data,3,6,0.0152
+IGSM-259576-OMS-26,Santa Fe Trail Center Museum and Research Library,2026,3,Public and civic,3,0,0.0126
+LG-259749-OLS-26,University of Florida,2026,0,Collections,3,5,0.0126
+LG-259571-OLS-26,Southwest Center for Educational Excellence,2026,4,Workforce skills,3,3,0.0123
+LG-256616-OLS-24,University of Virginia (University of Virginia Library),2024,2,Research data,3,5,0.0118
+LG-89-17-0218-17,Columbia University (Columbia University Media Center for Art History and Archeology),2017,0,Collections,3,5,0.0116
+RE-259668-OLS-26,University of North Texas College of Information,2026,2,Research data,3,6,0.0113
+LG-260450-OLS-26,Georgia Tech Library,2026,3,Public and civic,3,2,0.0104
+MH-259557-OMS-26,"Black Archives, History and Research Foundation of South Florida",2026,0,Collections,3,2,0.0101
+LG-260195-OLS-26,"University of Maryland, Baltimore Campus",2026,0,Collections,3,5,0.0097
+LG-260439-OLS-26,Northern Illinois University,2026,2,Research data,3,4,0.0095
+LG-06-13-0178-13,North Carolina State University Libraries (NCSU),2013,0,Collections,3,0,0.0094
+LG-259840-OLS-26,Virginia Tech University Libraries,2026,0,Collections,3,2,0.0091
+RE-256655-OLS-24,Virginia Polytechnic Institute (Virginia Polytechnic Institute and State University Libraries),2024,2,Research data,4,2,0.0083
+LG-256640-OLS-24,George Mason University (The Virtual Library of Virginia),2024,0,Collections,3,5,0.0081
+LG-71-17-0124-17,"University of Maryland, College Park",2017,2,Research data,3,4,0.0076
+LG-252299-OLS-22,WGBH Educational Foundation,2022,0,Collections,3,6,0.0076
+RE-260065-OLS-26,Carnegie Mellon University Libraries,2026,1,AI literacy,4,7,0.0073
+LG-252307-OLS-22,Montana State University (Montana State University Library),2022,3,Public and civic,3,2,0.0052
+RE-259940-OLS-26,COBIMET,2026,4,Workforce skills,3,3,0.0044
+21MP-259409-OMS-26,North Carolina Aquarium at Roanoke Island,2026,4,Workforce skills,3,0,0.0032
+LG-259991-OLS-26,New Jersey State Library,2026,3,Public and civic,4,3,0.0028
+LG-37-19-0078-19,Virginia Polytechnic Institute,2019,2,Research data,3,1,0.0011
+LG-71-17-0202-17,University of North Texas,2017,2,Research data,3,1,0.0007
+RE-260023-OLS-26,American University,2026,4,Workforce skills,3,0,0.0005
+LG-254889-OLS-23,University at Albany (SUNY Albany Center for Technology in Government),2023,3,Public and civic,3,3,0.0
